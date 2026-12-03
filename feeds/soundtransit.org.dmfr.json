@@ -36,6 +36,18 @@
               "feed_onestop_id": "f-c29-communitytransit"
             },
             {
+              "feed_onestop_id": "f-c29-communitytransit~rt"
+            },
+            {
+              "feed_onestop_id": "f-kingcountymetro~rt"
+            },
+            {
+              "feed_onestop_id": "f-piercetransit~rt"
+            },
+            {
+              "feed_onestop_id": "f-soundtransit~piercetransit~rt~alerts"
+            },
+            {
               "feed_onestop_id": "f-soundtransit~rt"
             }
           ],
@@ -46,6 +58,28 @@
           }
         }
       ]
+    },
+    {
+      "id": "f-soundtransit~piercetransit~rt~alerts",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_alerts": "https://s3.amazonaws.com/stx-pt-service-alerts-prod/alerts.pb"
+      },
+      "license": {
+        "url": "https://www.soundtransit.org/help-contacts/business-information/open-transit-data-otd/transit-data-terms-use"
+      }
+    },
+    {
+      "id": "f-soundtransit~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://feeds.soundtransit.org/vehicle_positions.pb",
+        "realtime_trip_updates": "https://feeds.soundtransit.org/trip_updates.pb",
+        "realtime_alerts": "https://s3.amazonaws.com/st-service-alerts-prod/alerts.pb"
+      },
+      "license": {
+        "url": "https://www.soundtransit.org/help-contacts/business-information/open-transit-data-otd/transit-data-terms-use"
+      }
     }
   ]
 }
