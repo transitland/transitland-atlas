@@ -859,6 +859,22 @@
       }
     },
     {
+      "id": "f-piercetransit~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://api.goswift.ly/real-time/pierce-transit/gtfs-rt-vehicle-positions",
+        "realtime_trip_updates": "https://api.goswift.ly/real-time/pierce-transit/gtfs-rt-trip-updates"
+      },
+      "license": {
+        "url": "https://www.goswift.ly/api-license"
+      },
+      "authorization": {
+        "type": "header",
+        "param_name": "Authorization",
+        "info_url": "https://goswift.ly/realtime-api-key"
+      }
+    },
+    {
       "id": "f-redwood~coast~transit~rt",
       "spec": "gtfs-rt",
       "urls": {
