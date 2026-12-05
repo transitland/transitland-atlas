@@ -1032,6 +1032,29 @@
       }
     },
     {
+      "id": "f-kochitabi~myyubus~jp",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api-public.odpt.org/api/v4/files/odpt/KochiTabi/myyubus.zip?date=current"
+      },
+      "license": {
+        "spdx_identifier": "CC-BY-4.0"
+      }
+    },
+    {
+      "id": "f-kochitabi~myyubus~jp~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://api-public.odpt.org/api/v4/gtfs/realtime/odpt_KochiTabi_myyubus_vehicle",
+        "realtime_trip_updates": "https://api-public.odpt.org/api/v4/gtfs/realtime/odpt_KochiTabi_myyubus_trip_update",
+        "realtime_alerts": "https://api-public.odpt.org/api/v4/gtfs/realtime/odpt_KochiTabi_myyubus_alert"
+      },
+      "tags": {
+        "odpt_dataset_id": "myyubus",
+        "odpt_organization_id": "KochiTabi"
+      }
+    },
+    {
       "id": "f-kokubunjicity~kokubunji~city~bunbus~jp",
       "supersedes_ids": [
         "f-東京都国分寺市地域バスぶんバス",
@@ -2695,6 +2718,20 @@
         },
         {
           "feed_onestop_id": "f-kochiseinantraffic~shimaashibus~jp"
+        }
+      ]
+    },
+    {
+      "onestop_id": "o-kochitabi",
+      "name": "高知県観光コンベンション協会",
+      "short_name": "Kochi Visitors & Convention Association",
+      "website": "https://kochi-tabi.jp/corp/kvca/outline.html",
+      "associated_feeds": [
+        {
+          "feed_onestop_id": "f-kochitabi~myyubus~jp"
+        },
+        {
+          "feed_onestop_id": "f-kochitabi~myyubus~jp~rt"
         }
       ]
     },
