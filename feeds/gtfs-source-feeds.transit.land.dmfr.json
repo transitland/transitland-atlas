@@ -773,6 +773,9 @@
     },
     {
       "id": "f-autobuses~y~trenes~en~cataluña~versión~completa",
+      "supersedes_ids": [
+        "f-autobuses~y~trenes~en~cataluña~versión~simplificada"
+      ],
       "spec": "gtfs",
       "urls": {
         "static_current": "https://gtfs-source-feeds.transit.land/es-nap-2060.zip",
@@ -796,44 +799,6 @@
       "tags": {
         "es_nap_fichero_id": "2060"
       }
-    },
-    {
-      "id": "f-autobuses~y~trenes~en~cataluña~versión~simplificada",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://gtfs-source-feeds.transit.land/es-nap-2059.zip",
-        "static_historic": [
-          "https://nap.transportes.gob.es/api/Fichero/download/2059"
-        ]
-      },
-      "license": {
-        "url": "https://nap.transportes.gob.es/licencia-datos",
-        "use_without_attribution": "no",
-        "create_derived_product": "yes",
-        "commercial_use_allowed": "yes",
-        "share_alike_optional": "yes",
-        "attribution_text": "Powered by MITRAMS",
-        "attribution_instructions": "Must include attribution text and a link to https://www.transportes.gob.es/"
-      },
-      "authorization": {
-        "type": "query_param",
-        "param_name": "token"
-      },
-      "tags": {
-        "es_nap_fichero_id": "2059"
-      },
-      "operators": [
-        {
-          "onestop_id": "o-mataro",
-          "name": "Mataro",
-          "website": "http://www.matarobus.cat/",
-          "associated_feeds": [
-            {
-              "gtfs_agency_id": "MAT_1"
-            }
-          ]
-        }
-      ]
     },
     {
       "id": "f-autobusos~de~lleida",
@@ -1577,7 +1542,13 @@
         {
           "onestop_id": "o-mataro",
           "name": "MATARO",
-          "website": "https://www.matarobus.cat"
+          "website": "https://www.matarobus.cat",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "MAT_1",
+              "feed_onestop_id": "f-autobuses~y~trenes~en~cataluña~versión~completa"
+            }
+          ]
         }
       ]
     },
