@@ -3,40 +3,61 @@
   "feeds": [
     {
       "id": "f-tram~tbs",
+      "supersedes_ids": [
+        "f-tranvía~metropolitano~besós~barcelona"
+      ],
       "spec": "gtfs",
       "urls": {
         "static_current": "https://opendata.tram.cat/GTFS/zip/TBS.zip"
       },
       "license": {
         "url": "https://opendata.tram.cat/assets/pdf/condicions_en.pdf"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
       "id": "f-tram~tbx",
+      "supersedes_ids": [
+        "f-tranvía~metropolitano~barcelona"
+      ],
       "spec": "gtfs",
       "urls": {
         "static_current": "https://opendata.tram.cat/GTFS/zip/TBX.zip"
       },
       "license": {
         "url": "https://opendata.tram.cat/assets/pdf/condicions_en.pdf"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     }
   ],
   "operators": [
     {
       "onestop_id": "o-tram",
+      "supersedes_ids": [
+        "o-trambaix",
+        "o-trambesòs"
+      ],
       "name": "Tramvia Metropolità",
       "short_name": "TRAM",
       "website": "https://www.tram.cat",
       "associated_feeds": [
         {
+          "gtfs_agency_id": "TBX_1",
+          "feed_onestop_id": "f-autobuses~y~trenes~en~cataluña~versión~completa"
+        },
+        {
+          "gtfs_agency_id": "TBS_2",
+          "feed_onestop_id": "f-autobuses~y~trenes~en~cataluña~versión~completa"
+        },
+        {
           "feed_onestop_id": "f-tram~tbs"
         },
         {
           "feed_onestop_id": "f-tram~tbx"
-        },
-        {
-          "feed_onestop_id": "f-tranvía~metropolitano~barcelona"
         }
       ],
       "tags": {

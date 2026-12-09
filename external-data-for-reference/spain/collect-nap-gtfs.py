@@ -60,6 +60,20 @@ EXCLUDED_FICHERO_IDS = {
     "1712": "VAC-245 Huesca-Barcelona: expired 2024, not republished",
     "1713": "VAC-124 Huesca-Lleida: expired 2024, not republished",
     "2059": "Cataluña versión simplificada: a strict subset of the versión completa (2060)",
+    "1097": "Autobús urbano de Madrid: EMT Madrid's feed, registered from emtmadrid.es",
+    "1135": "Consorcio Regional de Transportes de Madrid's copy of EMT Madrid, registered from emtmadrid.es",
+    "1495": "Autobús urbano de Palma de Mallorca: EMT Palma's feed, registered from github.com/emtpalma",
+    "1564": "Autobús urbano de Granada: registered from movilidadgranada.org",
+    "1272": "Transporte público de la isla de Mallorca: TIB's feed, registered from tib.org",
+    "1571": "FGC: registered from fgc.cat",
+    "1328": "TMB bus y metro: registered from tmb.cat",
+    "1496": "Autobús metropolitano Barcelona: AMB's feed, registered from ambmobilitat.cat",
+    "1329": "Trambaix: registered from opendata.tram.cat",
+    "1330": "Trambesòs: registered from opendata.tram.cat",
+    "1098": "Renfe media y larga distancia y AVE: registered from renfe.com",
+    "2072": "Autocares Lázara: its routes are in Autocares Rías Baixas (1843)",
+    "1844": "Autobús urbano de Pinto: expired 2024; its routes are in ALSA Comunidad de Madrid (2555)",
+    "1687": "Tranvía de Zaragoza: also in Transporte urbano de Zaragoza (1176)",
 }
 
 # API configuration

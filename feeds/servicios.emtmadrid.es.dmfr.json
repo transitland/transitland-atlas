@@ -3,6 +3,10 @@
   "feeds": [
     {
       "id": "f-ezjm-empresamunicipaldetransportes",
+      "supersedes_ids": [
+        "f-autobús~urbano~de~madrid",
+        "f-ezj-informaciónoficial~consorcioregionaldetransportesdemadrid"
+      ],
       "spec": "gtfs",
       "urls": {
         "static_current": "https://servicios.emtmadrid.es:8443/gtfs/transitemt.zip"
@@ -13,6 +17,9 @@
       "operators": [
         {
           "onestop_id": "o-ezjm-empresamunicipaldetransportes",
+          "supersedes_ids": [
+            "o-empresa~municipal~de~transportes"
+          ],
           "name": "Empresa Municipal de Transportes",
           "short_name": "EMT Madrid",
           "website": "http://www.emtmadrid.es",

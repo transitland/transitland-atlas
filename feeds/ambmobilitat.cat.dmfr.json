@@ -3,6 +3,9 @@
   "feeds": [
     {
       "id": "f-sp3e-authosa~mohnsl~oliverassl~rosanbussl~solerisauret~sgmt~tc",
+      "supersedes_ids": [
+        "f-autobús~metropolitano~barcelona"
+      ],
       "spec": "gtfs",
       "urls": {
         "static_current": "http://www.ambmobilitat.cat/OpenData/google_transit.zip",
@@ -12,6 +15,9 @@
       },
       "license": {
         "url": "https://www.amb.cat/s/web/area-metropolitana/dades-obertes/condicions-d-us.html"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     }
   ]
