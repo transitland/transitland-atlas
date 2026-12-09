@@ -3,6 +3,9 @@
   "feeds": [
     {
       "id": "f-u09-paris~metro~bus~tram",
+      "supersedes_ids": [
+        "f-u0-sncf~transilien~rer"
+      ],
       "spec": "gtfs",
       "urls": {
         "static_current": "https://data.iledefrance-mobilites.fr/api/v2/catalog/datasets/offre-horaires-tc-gtfs-idfm/files/a925e164271e4bca93433756d6a340d1",
@@ -21,7 +24,31 @@
         "type": "header",
         "param_name": "Authorization",
         "info_url": "https://prim.iledefrance-mobilites.fr"
-      }
+      },
+      "operators": [
+        {
+          "onestop_id": "o-u09-rer",
+          "name": "RATP",
+          "short_name": "RER",
+          "website": "http://www.ratp.fr",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:71"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-u09-transilien",
+          "name": "SNCF",
+          "short_name": "Transilien",
+          "website": "http://www.transilien.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1046"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
