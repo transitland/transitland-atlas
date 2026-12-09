@@ -13,6 +13,20 @@
       }
     },
     {
+      "id": "f-autobuslangroisprtpartir~seau~linggo",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=LAN",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/80403/download"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/offre-de-transport-du-reseau-linggo-en-ville-petr-du-pays-de-langres"
+      }
+    },
+    {
       "id": "f-auvergne~rhône~alpes~oùra",
       "spec": "gtfs",
       "urls": {
@@ -185,6 +199,81 @@
       }
     },
     {
+      "id": "f-elsa~seau~deslestat~fr",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=CCSelestat",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/80401/download"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/offre-de-transport-du-reseau-elsa-petr-selestat-alsace-centrale"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-u0t6-elsa",
+          "name": "ELSA",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-elsa~seau~deslestat~fr~rt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-forbus~seau~fr",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=FORBUS",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/80467/download"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/fr-200052264-t0007-0000-1"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-u0sz-forbus",
+          "name": "Forbus",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-forbus~seau~fr~rt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-imagine~seau~depinal~fr",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=IMAGINE",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/80461/download"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/fr-200052264-t0009-0000-1"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-u0s-imagine",
+          "name": "KEOLIS",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-imagine~seau~depinal~fr~rt"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "f-isibus~sarrebourg~fr",
       "spec": "gtfs",
       "urls": {
@@ -194,6 +283,31 @@
         "spdx_identifier": "etalab-2.0",
         "url": "https://transport.data.gouv.fr/datasets/fr-200052264-t0026-0000-1"
       }
+    },
+    {
+      "id": "f-keolis~seau~riv~fr",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=RIV",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/83277/download"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/offre-de-transport-du-reseau-rivconnect-communaute-de-communes-rives-de-moselle"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-u0sru-keolis",
+          "name": "Riv'Connect",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-keolis~seau~riv~fr~rt"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "f-le~bus~clermontois~fr",
@@ -389,6 +503,31 @@
       }
     },
     {
+      "id": "f-mouvo~seau~mouv~fr",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=EPY",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/80443/download"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/fr-200052264-t0012-0000-1"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-u0dy-mouvéo",
+          "name": "Mouvéo",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-mouvo~seau~mouv~fr~rt"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "f-orizo~grand~avignon",
       "spec": "gtfs",
       "urls": {
@@ -429,6 +568,31 @@
         "spdx_identifier": "etalab-2.0",
         "url": "https://transport.data.gouv.fr/datasets/reseau-orizo-grand-avignon"
       }
+    },
+    {
+      "id": "f-passo~seau~pass~fr",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=Obernai",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/80439/download"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/fr-200052264-t0041-0000-1"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-u0t7d-passo",
+          "name": "KEOLIS",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-passo~seau~pass~fr~rt"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "f-pass~thelle~bus~fr",
@@ -495,6 +659,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/reseau-interurbain-cars-region-ain-01",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -510,6 +677,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/reseau-interurbain-cars-region-ardeche-07",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -525,6 +695,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/reseau-interurbain-cars-region-express",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -540,6 +713,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/reseau-interurbain-cars-region-haute-savoie-74",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -555,6 +731,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/reseau-interurbain-cars-region-loire-42",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -570,6 +749,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/reseau-interurbain-cars-region-savoie-73",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -659,6 +841,31 @@
       }
     },
     {
+      "id": "f-sub~seau~moselleetmadon~fr",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=LESUB",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/80431/download"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/fr-200052264-t0039-0000-1"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-u0sk-sub",
+          "name": "SUB Nancy",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-sub~seau~moselleetmadon~fr~rt"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "f-sylvia~saint~die~fr",
       "spec": "gtfs",
       "urls": {
@@ -728,6 +935,48 @@
       }
     },
     {
+      "id": "f-tgemeusemoselle~seau~fil~fr",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=LEFIL",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/80445/download"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/fr-200052264-t0038-0000-1"
+      }
+    },
+    {
+      "id": "f-ticea~seau~tic~fr",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=SDZ",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/80477/download"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/fr-200052264-t0010-0000-1"
+      }
+    },
+    {
+      "id": "f-trace~seau~fr",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=CAC",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/80479/download"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/fr-200052264-t0004-0000-1"
+      }
+    },
+    {
       "id": "f-tub~bar~le~duc~fr",
       "spec": "gtfs",
       "urls": {
@@ -759,6 +1008,20 @@
       "license": {
         "spdx_identifier": "etalab-2.0",
         "url": "https://transport.data.gouv.fr/datasets/fr-200052264-t0003-0000-1"
+      }
+    },
+    {
+      "id": "f-tummnhildien~seau~tum~fr",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.grandest2.cityway.fr/exs/GTFS?Key=OPENDATA&OperatorCode=SMD",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/80471/download"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/fr-200052264-t0030-0000-1"
       }
     }
   ]

@@ -35,17 +35,6 @@
       }
     },
     {
-      "id": "f-abalanina~seau~balanina~fr",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://www.data.gouv.fr/api/1/datasets/r/f88c086a-4fe1-4af1-a027-f809d4422b65"
-      },
-      "license": {
-        "spdx_identifier": "etalab-2.0",
-        "url": "https://transport.data.gouv.fr/datasets/gtfs-transport-horaires-des-lignes-de-la-communaute-dile-rousse-balagne-a-balanina"
-      }
-    },
-    {
       "id": "f-agglobus~rodez~fr",
       "spec": "gtfs",
       "urls": {
@@ -179,14 +168,19 @@
       "id": "f-alternéo~reunion",
       "spec": "gtfs",
       "urls": {
-        "static_current": "https://transport.data.gouv.fr/resources/80676/download",
+        "static_current": "https://www.data.gouv.fr/api/1/datasets/r/6fee690a-f80c-4083-ac19-34341b864fe8",
         "static_historic": [
+          "https://transport.data.gouv.fr/resources/80676/download",
           "https://www.data.gouv.fr/fr/datasets/r/b3cb4731-a954-4e77-b9f4-80bd36da3281"
         ]
       },
       "license": {
         "spdx_identifier": "etalab-2.0",
         "url": "https://transport.data.gouv.fr/datasets/donnees-du-reseau-alterneo"
+      },
+      "tags": {
+        "udata_dataset": "donnees-du-reseau-alterneo",
+        "udata_host": "www.data.gouv.fr"
       },
       "operators": [
         {
@@ -233,6 +227,9 @@
       "license": {
         "spdx_identifier": "etalab-2.0",
         "url": "https://transport.data.gouv.fr/datasets/offre-de-transports-urbain-du-reseau-amelys-gtfs"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -442,7 +439,25 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/offre-de-transport-cobas",
         "share_alike_optional": "no"
-      }
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-ezzj-baia",
+          "supersedes_ids": [
+            "o-ezzj-baiaarcachon"
+          ],
+          "name": "Baïa",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "COBAS:Operator:BAIA",
+              "feed_onestop_id": "f-naq~pigma"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "f-bluelines~martinique~fr",
@@ -463,11 +478,18 @@
       "id": "f-brittanyferries~fr",
       "spec": "gtfs",
       "urls": {
-        "static_current": "https://transport.data.gouv.fr/resources/83427/download"
+        "static_current": "https://www.data.gouv.fr/api/1/datasets/r/2b1461b3-da9c-42ad-92b9-ea78b198ff0c",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/83427/download"
+        ]
       },
       "license": {
         "spdx_identifier": "etalab-2.0",
         "url": "https://transport.data.gouv.fr/datasets/horaires-des-traversees-brittany-ferries"
+      },
+      "tags": {
+        "udata_dataset": "horaires-des-traversees-brittany-ferries",
+        "udata_host": "www.data.gouv.fr"
       },
       "operators": [
         {
@@ -531,6 +553,21 @@
       }
     },
     {
+      "id": "f-cable~courchevel~fr",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.data.gouv.fr/api/1/datasets/r/a61e0a07-2dfe-4d53-a8e5-46e6d36bcc63"
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/transport-urbain-par-cable-courchevel-hiver-2026-2027"
+      },
+      "tags": {
+        "udata_dataset": "transport-urbain-par-cable-courchevel-hiver-2026-2027",
+        "udata_host": "www.data.gouv.fr"
+      }
+    },
+    {
       "id": "f-carsdelbos~seau~figeac~fr",
       "spec": "gtfs",
       "urls": {
@@ -574,6 +611,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-des-reseaux-naq-cor-nva-m-1",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -586,6 +626,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-des-reseaux-naq-cre-nva-m-1",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -598,6 +641,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-des-reseaux-naq-vie-nva-m-1",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -718,8 +764,15 @@
       "operators": [
         {
           "onestop_id": "o-u0hv-chamonixmobilite",
+          "supersedes_ids": [
+            "o-u0hv-chamonix~chamonixbus"
+          ],
           "name": "Chamonix Mobilite",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "CHAMONIX:Network:1:LOC",
+              "feed_onestop_id": "f-auvergne~rhône~alpes~oùra"
+            },
             {
               "feed_onestop_id": "f-chamonix~bus~rt"
             }
@@ -1053,6 +1106,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-des-reseaux-naq-vdg-nva-m-1",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -1134,8 +1190,15 @@
       "operators": [
         {
           "onestop_id": "o-gbmy-glazgo",
+          "supersedes_ids": [
+            "o-gbmz5-auraybusauray"
+          ],
           "name": "GLAZGO",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "AURAYBUS",
+              "feed_onestop_id": "f-gbwc-mobibreizh"
+            },
             {
               "feed_onestop_id": "f-glazgo~seau~fr~rt"
             }
@@ -1263,11 +1326,18 @@
       "operators": [
         {
           "onestop_id": "o-ibus~bernay~fr",
+          "supersedes_ids": [
+            "o-bernay"
+          ],
           "name": "I'Bus",
           "website": "https://www.keolisnormandieseine.fr/fr/",
           "associated_feeds": [
             {
               "feed_onestop_id": "f-ibus~bernay~fr~rt"
+            },
+            {
+              "gtfs_agency_id": "ATOUMOD014:Network:014:LOC",
+              "feed_onestop_id": "f-sp9x-normandie"
             }
           ]
         }
@@ -1378,7 +1448,16 @@
       "license": {
         "spdx_identifier": "etalab-2.0",
         "url": "https://transport.data.gouv.fr/datasets/reseau-karouest"
-      }
+      },
+      "operators": [
+        {
+          "onestop_id": "o-m-karouest",
+          "name": "Kar'Ouest",
+          "tags": {
+            "wikidata_id": "Q136701912"
+          }
+        }
+      ]
     },
     {
       "id": "f-karulis~guadeloupe~fr",
@@ -1467,8 +1546,15 @@
       "operators": [
         {
           "onestop_id": "o-gbqp-kicéo",
+          "supersedes_ids": [
+            "o-gbqp-kicéovannesagglomération"
+          ],
           "name": "Kicéo",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "KICEO",
+              "feed_onestop_id": "f-gbwc-mobibreizh"
+            },
             {
               "feed_onestop_id": "f-kico~seau~kic~fr~rt"
             }
@@ -1627,6 +1713,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-des-reseaux-naq-bri-nva-m-1",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -1787,8 +1876,15 @@
       "operators": [
         {
           "onestop_id": "o-gbws-mat",
+          "supersedes_ids": [
+            "o-gbws-matstmaloagglomération"
+          ],
           "name": "MAT",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "MAT",
+              "feed_onestop_id": "f-gbwc-mobibreizh"
+            },
             {
               "feed_onestop_id": "f-mat~seau~fr~rt"
             }
@@ -1848,6 +1944,42 @@
       ]
     },
     {
+      "id": "f-mocacommunautdecommunescauxaustreberthe~seau~moca",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.data.gouv.fr/api/1/datasets/r/71bdaa04-56e9-4257-8595-6d37fb874da0",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/82309/download"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/moca-communaute-de-communes-caux-austreberthe"
+      },
+      "tags": {
+        "udata_dataset": "moca-communaute-de-communes-caux-austreberthe",
+        "udata_host": "www.data.gouv.fr"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-u0b9v-mocacommunautédecommunescauxaustreberthe",
+          "supersedes_ids": [
+            "o-u0b9v-mocapavillyvillers~ecallesbarentin"
+          ],
+          "name": "MOCA (Communauté de Communes Caux Austreberthe)",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-mocacommunautdecommunescauxaustreberthe~seau~moca~rt"
+            },
+            {
+              "gtfs_agency_id": "ATOUMOD041:Network:041:LOC",
+              "feed_onestop_id": "f-sp9x-normandie"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "f-moova~seau~devesoul~fr",
       "spec": "gtfs",
       "urls": {
@@ -1894,8 +2026,15 @@
       "operators": [
         {
           "onestop_id": "o-u02zb-moveterritoiresvendômois",
+          "supersedes_ids": [
+            "o-u02x-moveterritoiresvendômois"
+          ],
           "name": "MOVE",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "VENDOME:Operator:MOVE",
+              "feed_onestop_id": "f-filbleutours~agr~gat~fr"
+            },
             {
               "feed_onestop_id": "f-moveterritoiresvendmois~seau~move~rt"
             }
@@ -2385,8 +2524,15 @@
       "operators": [
         {
           "onestop_id": "o-gbtc-pondibus",
+          "supersedes_ids": [
+            "o-gbwc-mobibreizh-pondibusetmoovipontivy"
+          ],
           "name": "Pondibus",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "PONDIBUS",
+              "feed_onestop_id": "f-gbwc-mobibreizh"
+            },
             {
               "feed_onestop_id": "f-pondibus~seau~pontivy~fr~rt"
             }
@@ -2450,6 +2596,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-des-reseaux-naq-per-nva-m-1",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -2466,8 +2615,15 @@
       "operators": [
         {
           "onestop_id": "o-gbt1-qub",
+          "supersedes_ids": [
+            "o-gbt1-qubquimperurbain"
+          ],
           "name": "QUB",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "QUB",
+              "feed_onestop_id": "f-gbwc-mobibreizh"
+            },
             {
               "feed_onestop_id": "f-qub~seau~fr~rt"
             }
@@ -2498,6 +2654,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-des-reseaux-naq-roc-nva-m-1",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -2536,6 +2695,24 @@
       }
     },
     {
+      "id": "f-red~seau~fr",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.data.gouv.fr/api/1/datasets/r/f395ec2c-2fab-4f96-bab9-404059d99fe8",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/83512/download"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/reseau-urbain-de-redon-agglomeration"
+      },
+      "tags": {
+        "udata_dataset": "reseau-urbain-de-redon-agglomeration",
+        "udata_host": "www.data.gouv.fr"
+      }
+    },
+    {
       "id": "f-reseau~maelis~montlucon~communaute",
       "spec": "gtfs",
       "urls": {
@@ -2558,8 +2735,15 @@
       "operators": [
         {
           "onestop_id": "o-u01z-maelis",
+          "supersedes_ids": [
+            "o-u01zd-montlucon~maelis"
+          ],
           "name": "Maelis",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "MONTLUCON:Network:1:LOC",
+              "feed_onestop_id": "f-auvergne~rhône~alpes~oùra"
+            },
             {
               "feed_onestop_id": "f-reseau~maelis~montlucon~communaute~rt"
             }
@@ -2660,6 +2844,27 @@
       }
     },
     {
+      "id": "f-rhdf59p3b~seau~arc~fr",
+      "supersedes_ids": [
+        "f-hauts~de~france~du~nord~3b"
+      ],
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.data.gouv.fr/api/1/datasets/r/48be17b9-ac1d-48c2-b7c8-58afa1bc41d0",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/83396/download"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/gtfs-reseau-arc-en-ciel-secteur-nord-perimetre-caudresis-catesis"
+      },
+      "tags": {
+        "udata_dataset": "gtfs-reseau-arc-en-ciel-secteur-nord-perimetre-caudresis-catesis",
+        "udata_host": "www.data.gouv.fr"
+      }
+    },
+    {
       "id": "f-rhdf80sco~seau~scolaire~fr",
       "spec": "gtfs",
       "urls": {
@@ -2736,7 +2941,10 @@
             {
               "feed_onestop_id": "f-rseaumistral~seau~mistral~fr~rt"
             }
-          ]
+          ],
+          "tags": {
+            "wikidata_id": "Q3456576"
+          }
         }
       ]
     },
@@ -2844,10 +3052,18 @@
       "operators": [
         {
           "onestop_id": "o-semop~seau~rezo~fr",
-          "name": "REZO'BUS",
+          "supersedes_ids": [
+            "o-bolbec"
+          ],
+          "name": "Rézo'Bus",
+          "website": "https://cauxseine.fr",
           "associated_feeds": [
             {
               "feed_onestop_id": "f-semop~seau~rezo~fr~rt"
+            },
+            {
+              "gtfs_agency_id": "ATOUMOD019:Network:019:LOC",
+              "feed_onestop_id": "f-sp9x-normandie"
             }
           ]
         }
@@ -2885,7 +3101,10 @@
             {
               "feed_onestop_id": "f-setram~seau~culemans~fr~rt"
             }
-          ]
+          ],
+          "tags": {
+            "wikidata_id": "Q3487835"
+          }
         }
       ]
     },
@@ -3047,7 +3266,10 @@
             {
               "gtfs_agency_id": "ATOUMOD001:Network:001:LOC"
             }
-          ]
+          ],
+          "tags": {
+            "wikidata_id": "Q3537964"
+          }
         },
         {
           "onestop_id": "o-bdo",
@@ -3056,29 +3278,6 @@
           "associated_feeds": [
             {
               "gtfs_agency_id": "ATOUMOD102:Network:102:LOC"
-            }
-          ]
-        },
-        {
-          "onestop_id": "o-bernay",
-          "name": "BMOB (ville de Bernay)",
-          "website": "http://www.bernay27.fr",
-          "associated_feeds": [
-            {
-              "gtfs_agency_id": "ATOUMOD014:Network:014:LOC"
-            },
-            {
-              "feed_onestop_id": "f-zenbus~bernay~rt"
-            }
-          ]
-        },
-        {
-          "onestop_id": "o-bolbec",
-          "name": "Rezo'Bus (Caux Seine Agglo)",
-          "website": "https://cauxseine.fr",
-          "associated_feeds": [
-            {
-              "gtfs_agency_id": "ATOUMOD019:Network:019:LOC"
             }
           ]
         },
@@ -3117,11 +3316,17 @@
         },
         {
           "onestop_id": "o-ca~amibus",
+          "supersedes_ids": [
+            "o-gbxmg-tivaurbainintercomdelavireaunoireau"
+          ],
           "name": "Amibus (Communauté de Commune de Vire)",
           "website": "https://www.virenormandie.fr",
           "associated_feeds": [
             {
               "gtfs_agency_id": "ATOUMOD101:Network:101:LOC"
+            },
+            {
+              "feed_onestop_id": "f-amibusintercomdelavireaunoireau~seau~amibus"
             }
           ]
         },
@@ -3270,7 +3475,10 @@
             {
               "gtfs_agency_id": "ATOUMOD029:Network:029:LOC"
             }
-          ]
+          ],
+          "tags": {
+            "wikidata_id": "Q3537947"
+          }
         },
         {
           "onestop_id": "o-vikibus",
@@ -3464,8 +3672,15 @@
       "operators": [
         {
           "onestop_id": "o-gbx5h-surf",
+          "supersedes_ids": [
+            "o-gbx5h-surffougères"
+          ],
           "name": "SURF",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "SURF",
+              "feed_onestop_id": "f-gbwc-mobibreizh"
+            },
             {
               "feed_onestop_id": "f-surf~seau~fr~rt"
             }
@@ -3846,6 +4061,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-des-reseaux-naq-mdm-nva-m-1",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {

@@ -15,13 +15,27 @@
         "url": "https://transport.data.gouv.fr/datasets/reseau-interurbain-cars-region-isere-38-1",
         "share_alike_optional": "no"
       },
+      "tags": {
+        "exclude_from_global_query": "true"
+      },
       "operators": [
         {
           "onestop_id": "o-cars~région~fr",
+          "supersedes_ids": [
+            "o-u05-mobilitésm~carsrégion",
+            "o-u05-region~carsrégionisère"
+          ],
           "name": "Cars Région Isère",
           "associated_feeds": [
             {
+              "gtfs_agency_id": "ISERE:Network:1:LOC",
+              "feed_onestop_id": "f-auvergne~rhône~alpes~oùra"
+            },
+            {
               "feed_onestop_id": "f-cars~région~fr~rt"
+            },
+            {
+              "feed_onestop_id": "f-mobilites~m~c38"
             }
           ],
           "tags": {

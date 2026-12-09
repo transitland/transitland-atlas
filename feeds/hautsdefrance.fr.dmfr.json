@@ -32,16 +32,6 @@
       }
     },
     {
-      "id": "f-hauts~de~france~du~nord~3b",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://geocatalogue.hautsdefrance.fr/gtfs/RHDF_GTFS_COM_SCO_59_P3B.zip"
-      },
-      "license": {
-        "url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-gtfs-du-reseau-routier-regional-de-transport-scolaire-et-interurbain-59-nord"
-      }
-    },
-    {
       "id": "f-hauts~de~france~du~nord~4",
       "spec": "gtfs",
       "urls": {
@@ -137,6 +127,9 @@
   "operators": [
     {
       "onestop_id": "o-hauts~de~france",
+      "supersedes_ids": [
+        "o-u0f-rhdf~02~sco"
+      ],
       "name": "Région Hauts-de-France",
       "website": "https://transports.hautsdefrance.fr/",
       "associated_feeds": [
@@ -148,9 +141,6 @@
         },
         {
           "feed_onestop_id": "f-hauts~de~france~du~nord~3a"
-        },
-        {
-          "feed_onestop_id": "f-hauts~de~france~du~nord~3b"
         },
         {
           "feed_onestop_id": "f-hauts~de~france~du~nord~4"
@@ -204,6 +194,12 @@
         {
           "gtfs_agency_id": "C-O",
           "feed_onestop_id": "f-hauts~de~france~somme"
+        },
+        {
+          "feed_onestop_id": "f-rhdf02sco~seau~scolaire~fr"
+        },
+        {
+          "feed_onestop_id": "f-rhdf59p3b~seau~arc~fr"
         }
       ]
     }

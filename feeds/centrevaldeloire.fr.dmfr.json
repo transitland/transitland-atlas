@@ -88,9 +88,20 @@
         "url": "https://transport.data.gouv.fr/datasets/remi-offre-theorique-mobilite-reseau-interurbain-regional",
         "share_alike_optional": "no"
       },
+      "tags": {
+        "exclude_from_global_query": "true"
+      },
       "operators": [
         {
           "onestop_id": "o-remi~fr",
+          "supersedes_ids": [
+            "o-u09-rémi28",
+            "o-u02-rémi37",
+            "o-u09-rémi45",
+            "o-u02-rémi41",
+            "o-u03-rémi36",
+            "o-u03-rémi18"
+          ],
           "name": "Rémi - Réseau de Mobilité Interurbaine CVDL",
           "associated_feeds": [
             {
@@ -110,8 +121,35 @@
             },
             {
               "gtfs_agency_id": "REMI_18:Operator:R_mi18"
+            },
+            {
+              "gtfs_agency_id": "REMI28:Operator:REMI28",
+              "feed_onestop_id": "f-filbleutours~agr~gat~fr"
+            },
+            {
+              "gtfs_agency_id": "REMI37:Operator:REMI37",
+              "feed_onestop_id": "f-filbleutours~agr~gat~fr"
+            },
+            {
+              "gtfs_agency_id": "REMI45:Operator:REMI45",
+              "feed_onestop_id": "f-filbleutours~agr~gat~fr"
+            },
+            {
+              "gtfs_agency_id": "REMI41:Operator:REMI41",
+              "feed_onestop_id": "f-filbleutours~agr~gat~fr"
+            },
+            {
+              "gtfs_agency_id": "REMI36:Operator:R_mi36",
+              "feed_onestop_id": "f-filbleutours~agr~gat~fr"
+            },
+            {
+              "gtfs_agency_id": "REMI_18:Operator:R_mi18",
+              "feed_onestop_id": "f-filbleutours~agr~gat~fr"
             }
-          ]
+          ],
+          "tags": {
+            "wikidata_id": "Q39075313"
+          }
         }
       ]
     }

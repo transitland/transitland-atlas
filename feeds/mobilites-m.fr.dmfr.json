@@ -21,27 +21,10 @@
       "license": {
         "spdx_identifier": "ODbL-1.0",
         "url": "https://data.mobilites-m.fr/donnees"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
-    },
-    {
-      "id": "f-mobilites~m~fun",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://data.mobilites-m.fr/api/gtfs/FUN"
-      },
-      "license": {
-        "spdx_identifier": "ODbL-1.0",
-        "url": "https://data.mobilites-m.fr/donnees"
-      },
-      "operators": [
-        {
-          "onestop_id": "o-mobilites~m~fun",
-          "name": "Funiculaire de Saint-Hilaire du Touvet",
-          "tags": {
-            "wikidata_id": "Q99601"
-          }
-        }
-      ]
     },
     {
       "id": "f-mobilites~m~gsv",
@@ -94,7 +77,24 @@
       "license": {
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/horaires-theoriques-du-reseau-tag"
-      }
+      },
+      "operators": [
+        {
+          "onestop_id": "o-u0h0-mréso~métropolegrenobloise",
+          "supersedes_ids": [
+            "o-u0h1-mréso~grésivaudan"
+          ],
+          "name": "M réso",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-mobilites~m~gsv"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q131689044"
+          }
+        }
+      ]
     }
   ]
 }

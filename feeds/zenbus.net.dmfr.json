@@ -350,9 +350,16 @@
       "operators": [
         {
           "onestop_id": "o-zenbus~arche",
+          "supersedes_ids": [
+            "o-u052-tain~tournon~archeagglolebus"
+          ],
           "name": "Transport Arche",
           "website": "https://www.archeagglo.fr/vivre-ici/transport-mobilite/",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "TAINxTOURNON:Network:1:LOC",
+              "feed_onestop_id": "f-auvergne~rhône~alpes~oùra"
+            },
             {
               "feed_onestop_id": "f-zenbus~arche~rt"
             }
@@ -417,19 +424,6 @@
       "urls": {
         "realtime_vehicle_positions": "https://zenbus.net/gtfs/rt/poll.proto?file=vp&dataset=auch-alliance",
         "realtime_trip_updates": "https://zenbus.net/gtfs/rt/poll.proto?file=tu&dataset=auch-alliance"
-      },
-      "license": {
-        "spdx_identifier": "ODbL-1.0",
-        "url": "http://opendatacommons.org/licenses/odbl/summary/",
-        "share_alike_optional": "no"
-      }
-    },
-    {
-      "id": "f-zenbus~bernay~rt",
-      "spec": "gtfs-rt",
-      "urls": {
-        "realtime_vehicle_positions": "https://zenbus.net/gtfs/rt/poll.proto?file=vp&dataset=bernay",
-        "realtime_trip_updates": "https://zenbus.net/gtfs/rt/poll.proto?file=tu&dataset=bernay"
       },
       "license": {
         "spdx_identifier": "ODbL-1.0",
@@ -624,27 +618,6 @@
         "url": "http://opendatacommons.org/licenses/odbl/summary/",
         "share_alike_optional": "no"
       }
-    },
-    {
-      "id": "f-zenbus~coeur~de~tarentaise",
-      "spec": "gtfs",
-      "urls": {
-        "static_historic": [
-          "https://zenbus.net/gtfs/static/download.zip?dataset=coeur-de-tarentaise"
-        ]
-      },
-      "license": {
-        "spdx_identifier": "ODbL-1.0",
-        "url": "http://opendatacommons.org/licenses/odbl/summary/",
-        "share_alike_optional": "no"
-      },
-      "operators": [
-        {
-          "onestop_id": "o-zenbus~coeur~de~tarentaise",
-          "name": "Navettes Coeur de Tarentaise",
-          "website": "https://coeurdetarentaise.fr/mobilite/"
-        }
-      ]
     },
     {
       "id": "f-zenbus~granville~rt",
@@ -1047,9 +1020,16 @@
       "operators": [
         {
           "onestop_id": "o-zenbus~oloron~sainte~marie",
+          "supersedes_ids": [
+            "o-ezxtd-navetteurbaine~oloronsainte~marieccduhaut~béarn"
+          ],
           "name": "Navette Oloron Sainte-Marie",
           "website": "https://www.hautbearn.fr/vivre-habiter/se-deplacer/navette-oloron-sainte-marie",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "CA_HAUT_BEARN:Operator:TPO",
+              "feed_onestop_id": "f-naq~pigma"
+            },
             {
               "feed_onestop_id": "f-zenbus~oloron~sainte~marie~rt"
             }
@@ -1084,9 +1064,16 @@
       "operators": [
         {
           "onestop_id": "o-paris~saclay",
-          "name": "Paris Saclay",
+          "supersedes_ids": [
+            "o-u09t-paris~saclaymobilités"
+          ],
+          "name": "Paris-Saclay Mobilités",
           "website": "http://www.paris-saclay.com/vivre-ici/mobilite/navettes-gratuites-418.html",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:885",
+              "feed_onestop_id": "f-u09-paris~metro~bus~tram"
+            },
             {
               "feed_onestop_id": "f-zenbus~paris~saclay~rt"
             }
@@ -1195,9 +1182,16 @@
       "operators": [
         {
           "onestop_id": "o-zenbus~saintes",
+          "supersedes_ids": [
+            "o-buss"
+          ],
           "name": "Buss",
           "website": "https://www.buss-saintes.com/",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "CA_SAINTES:Operator:RDSAINTES",
+              "feed_onestop_id": "f-naq~pigma"
+            },
             {
               "feed_onestop_id": "f-zenbus~saintes~rt"
             }
@@ -1275,7 +1269,10 @@
             {
               "feed_onestop_id": "f-zenbus~sankeo~scolaire~rt"
             }
-          ]
+          ],
+          "tags": {
+            "wikidata_id": "Q2989888"
+          }
         }
       ]
     },
@@ -1607,6 +1604,9 @@
     },
     {
       "id": "f-zenbus~verdun",
+      "supersedes_ids": [
+        "f-rezo~seau~dugrandverdun~fr"
+      ],
       "spec": "gtfs",
       "urls": {
         "static_current": "https://zenbus.net/gtfs/static/download.zip?dataset=verdun-rezo"
@@ -1619,6 +1619,9 @@
       "operators": [
         {
           "onestop_id": "o-zenbus~verdun",
+          "supersedes_ids": [
+            "o-u0ez-rezo"
+          ],
           "name": "Rezo Grand Verdun",
           "website": "https://www.rezo-grandverdun.fr/",
           "associated_feeds": [
@@ -1631,6 +1634,9 @@
     },
     {
       "id": "f-zenbus~verdun~rt",
+      "supersedes_ids": [
+        "f-rezo~seau~dugrandverdun~fr~rt"
+      ],
       "spec": "gtfs-rt",
       "urls": {
         "realtime_vehicle_positions": "https://zenbus.net/gtfs/rt/poll.proto?dataset=verdun-rezo&file=vp",

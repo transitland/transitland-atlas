@@ -17,12 +17,18 @@
       "operators": [
         {
           "onestop_id": "o-gbp7-carabus~transdevroyanatlantique",
-          "name": "Transdev Royan Atlantique",
-          "short_name": "Carabus",
+          "supersedes_ids": [
+            "o-carabus"
+          ],
+          "name": "Carabus",
           "website": "http://www.carabus-transport.com",
           "associated_feeds": [
             {
               "gtfs_agency_id": "TDRA"
+            },
+            {
+              "gtfs_agency_id": "CA_ROYAN_ATLANTIQUE:Operator:TDRA",
+              "feed_onestop_id": "f-naq~pigma"
             }
           ]
         }

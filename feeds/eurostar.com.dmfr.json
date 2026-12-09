@@ -13,7 +13,27 @@
       },
       "license": {
         "url": "https://transport.data.gouv.fr/datasets/eurostar-gtfs"
-      }
+      },
+      "operators": [
+        {
+          "onestop_id": "o-u0-eurostar",
+          "supersedes_ids": [
+            "o-eurostar-thalys"
+          ],
+          "name": "Eurostar",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "ES"
+            },
+            {
+              "gtfs_agency_id": "TH"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q156013"
+          }
+        }
+      ]
     }
   ]
 }

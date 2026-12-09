@@ -3,6 +3,9 @@
   "feeds": [
     {
       "id": "f-u09-paris~metro~bus~tram",
+      "supersedes_ids": [
+        "f-u0-sncf~transilien~rer"
+      ],
       "spec": "gtfs",
       "urls": {
         "static_current": "https://data.iledefrance-mobilites.fr/api/v2/catalog/datasets/offre-horaires-tc-gtfs-idfm/files/a925e164271e4bca93433756d6a340d1",
@@ -21,7 +24,646 @@
         "type": "header",
         "param_name": "Authorization",
         "info_url": "https://prim.iledefrance-mobilites.fr"
-      }
+      },
+      "operators": [
+        {
+          "onestop_id": "o-u09-essonnesudouest",
+          "name": "Essonne Sud Ouest",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1059"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q113840605"
+          }
+        },
+        {
+          "onestop_id": "o-u09-mantois",
+          "name": "Mantois",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1052"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q22249399"
+          }
+        },
+        {
+          "onestop_id": "o-u09-ratp",
+          "name": "Régie autonome des transports parisiens",
+          "short_name": "RATP",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:Operator_100"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q643290;Q50716"
+          }
+        },
+        {
+          "onestop_id": "o-u09-rer",
+          "name": "Réseau express régional d'Île-de-France",
+          "short_name": "RER",
+          "website": "http://www.ratp.fr",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:71"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q216125"
+          }
+        },
+        {
+          "onestop_id": "o-u09-tramwaydîle~de~france",
+          "supersedes_ids": [
+            "o-u09y-stretto",
+            "o-u09t-ratpcaparcsudetouest"
+          ],
+          "name": "Tramway d'Île-de-France",
+          "short_name": "Tram",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:Operator_1042"
+            },
+            {
+              "gtfs_agency_id": "IDFM:Operator_1047"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q1142114"
+          }
+        },
+        {
+          "onestop_id": "o-u09-transilien",
+          "supersedes_ids": [
+            "o-u09w-île~de~francemobilités"
+          ],
+          "name": "Transilien",
+          "website": "http://www.transilien.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1046"
+            },
+            {
+              "gtfs_agency_id": "IDFM:1101"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q389554"
+          }
+        },
+        {
+          "onestop_id": "o-u09-valléeduloing~nemours",
+          "name": "Vallée du Loing - Nemours",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1075"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q125551947"
+          }
+        },
+        {
+          "onestop_id": "o-u09e-essonnesudest",
+          "name": "Essonne Sud Est",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1058"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q113840604"
+          }
+        },
+        {
+          "onestop_id": "o-u09g-fontainebleau~moret",
+          "name": "Fontainebleau - Moret",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1074"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q125519025"
+          }
+        },
+        {
+          "onestop_id": "o-u09m-centreetsudyvelines",
+          "name": "Centre et Sud Yvelines",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1081"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q125467068"
+          }
+        },
+        {
+          "onestop_id": "o-u09m-saint~quentin~en~yvelines",
+          "name": "Saint-Quentin-en-Yvelines",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1068"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q3456723"
+          }
+        },
+        {
+          "onestop_id": "o-u09q-cergy~pontoiseconfluence",
+          "name": "Cergy-Pontoise Confluence",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1082"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q125467072"
+          }
+        },
+        {
+          "onestop_id": "o-u09q-poissy~lesmureaux",
+          "name": "Poissy - Les Mureaux",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1051"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q109043145"
+          }
+        },
+        {
+          "onestop_id": "o-u09qp-saintgermainbouclesdeseine",
+          "name": "Saint Germain Boucles de Seine",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1062"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q113840602"
+          }
+        },
+        {
+          "onestop_id": "o-u09r-vexin",
+          "name": "Vexin",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1048"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q109043152"
+          }
+        },
+        {
+          "onestop_id": "o-u09s-cœurdessonne",
+          "name": "Cœur d'Essonne",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1076"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q109043141"
+          }
+        },
+        {
+          "onestop_id": "o-u09t-croixdusud",
+          "name": "Croix du Sud",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1093"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q137710710"
+          }
+        },
+        {
+          "onestop_id": "o-u09t-grandversailles",
+          "name": "Grand Versailles",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1077"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q123404219"
+          }
+        },
+        {
+          "onestop_id": "o-u09t-massy~juvisy",
+          "name": "Massy-Juvisy",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1092"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q140716910"
+          }
+        },
+        {
+          "onestop_id": "o-u09t-parissaclay",
+          "name": "Paris Saclay",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1060"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q21658054"
+          }
+        },
+        {
+          "onestop_id": "o-u09t-pompadour",
+          "name": "Pompadour",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1097"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q140796545"
+          }
+        },
+        {
+          "onestop_id": "o-u09t-rivegauche",
+          "name": "Rive Gauche",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1100"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q141964221"
+          }
+        },
+        {
+          "onestop_id": "o-u09t-seineorly",
+          "name": "Seine Orly",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1098"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q3456659"
+          }
+        },
+        {
+          "onestop_id": "o-u09u-evrycentreessonne",
+          "name": "Evry Centre Essonne",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1080"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q125518891"
+          }
+        },
+        {
+          "onestop_id": "o-u09u-grandmelun",
+          "name": "Grand Melun",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1050"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q3456690"
+          }
+        },
+        {
+          "onestop_id": "o-u09u-sénart",
+          "name": "Sénart",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:78"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q3456722"
+          }
+        },
+        {
+          "onestop_id": "o-u09v-borddemarne",
+          "name": "Bord de Marne",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1091"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q136981069"
+          }
+        },
+        {
+          "onestop_id": "o-u09v-magicalshuttle",
+          "name": "Magical Shuttle",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:Operator_231"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q97165875"
+          }
+        },
+        {
+          "onestop_id": "o-u09v-marne~la~vallée",
+          "name": "Marne-la-Vallée",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:64"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q3456696"
+          }
+        },
+        {
+          "onestop_id": "o-u09v-paysbriard",
+          "name": "Pays Briard",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1070"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q117261230;Q3456721"
+          }
+        },
+        {
+          "onestop_id": "o-u09v-valdyerresvaldeseine",
+          "name": "Val d'Yerres Val de Seine",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1057"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q113840606"
+          }
+        },
+        {
+          "onestop_id": "o-u09v2-marneetseine",
+          "name": "Marne et Seine",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1065"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q124809826"
+          }
+        },
+        {
+          "onestop_id": "o-u09w-argenteuil~bouclesdeseine",
+          "name": "Argenteuil - Boucles de Seine",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1054"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q110546497"
+          }
+        },
+        {
+          "onestop_id": "o-u09w-bouclesnorddeseine",
+          "name": "Boucles Nord de Seine",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1090"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q136722511"
+          }
+        },
+        {
+          "onestop_id": "o-u09w-expressroissy",
+          "name": "Express Roissy",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1089"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q138511825"
+          }
+        },
+        {
+          "onestop_id": "o-u09w-ladéfense~saintcloud",
+          "supersedes_ids": [
+            "o-u09tc-ratpcapdéfenseseineouest"
+          ],
+          "name": "La Défense - Saint Cloud",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1096"
+            },
+            {
+              "gtfs_agency_id": "IDFM:Operator_1055"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q139602473"
+          }
+        },
+        {
+          "onestop_id": "o-u09w-ourcq",
+          "name": "Ourcq",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1094"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q139618703"
+          }
+        },
+        {
+          "onestop_id": "o-u09w-plainesaint~denis",
+          "name": "Plaine Saint-Denis",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1095"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q140717348"
+          }
+        },
+        {
+          "onestop_id": "o-u09w-rivedroite",
+          "name": "Rive Droite",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1099"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q141964210"
+          }
+        },
+        {
+          "onestop_id": "o-u09w-valléedemontmorency",
+          "name": "Vallée de Montmorency",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1049"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q3456738"
+          }
+        },
+        {
+          "onestop_id": "o-u09w-valparisis",
+          "name": "Val Parisis",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1086"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q131422989"
+          }
+        },
+        {
+          "onestop_id": "o-u09x-hautvaldoise",
+          "name": "Haut Val d'Oise",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1083"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q125518962"
+          }
+        },
+        {
+          "onestop_id": "o-u09y-marneetbrie",
+          "name": "Marne et Brie",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1087"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q136762202;Q135439769"
+          }
+        },
+        {
+          "onestop_id": "o-u09y-roissyouest",
+          "name": "Roissy Ouest",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1071"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q124989290"
+          }
+        },
+        {
+          "onestop_id": "o-u09y-terresdenvol",
+          "name": "Terres d'Envol",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1069"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q120540359"
+          }
+        },
+        {
+          "onestop_id": "o-u09yf-adp",
+          "name": "Aéroports de Paris",
+          "short_name": "ADP",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:Operator_043"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q794563"
+          }
+        },
+        {
+          "onestop_id": "o-u09zj-roissyest",
+          "name": "Roissy Est",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1072"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q125380404"
+          }
+        },
+        {
+          "onestop_id": "o-u0d-brieet2morin",
+          "name": "Brie et 2 Morin",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1056"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q113840600"
+          }
+        },
+        {
+          "onestop_id": "o-u0d-meauxetourcq",
+          "name": "Meaux et Ourcq",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1055"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q97323827"
+          }
+        },
+        {
+          "onestop_id": "o-u0d5-paysdemontereau",
+          "name": "Pays de Montereau",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1073"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q125467074"
+          }
+        },
+        {
+          "onestop_id": "o-u0dh-provinois~brieetseine",
+          "name": "Provinois - Brie et Seine",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "IDFM:1078"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q123118045"
+          }
+        }
+      ]
     }
   ]
 }
