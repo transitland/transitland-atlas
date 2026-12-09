@@ -1073,6 +1073,46 @@
       }
     },
     {
+      "id": "f-dj3-ecat~fl~us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://passio3.com/ecat/passioTransit/gtfs/google_transit.zip",
+        "static_historic": [
+          "https://data.trilliumtransit.com/gtfs/ecat-fl-us/ecat-fl-us.zip"
+        ]
+      },
+      "tags": {
+        "gtfs_data_exchange": "escambia-county-area-transit"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-dj3-escambiacountyareatransit",
+          "name": "Escambia County Area Transit",
+          "short_name": "ECAT",
+          "website": "https://goecat.com/",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-dj3-ecat~fl~us~rt"
+            }
+          ],
+          "tags": {
+            "twitter_general": "rideecat",
+            "us_ntd_id": "40038",
+            "wikidata_id": "Q5396846"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-dj3-ecat~fl~us~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://passio3.com/ecat/passioTransit/gtfs/realtime/vehiclePositions",
+        "realtime_trip_updates": "https://passio3.com/ecat/passioTransit/gtfs/realtime/tripUpdates",
+        "realtime_alerts": "https://passio3.com/ecat/passioTransit/gtfs/realtime/serviceAlerts"
+      }
+    },
+    {
       "id": "f-dnq8-ninertransit",
       "spec": "gtfs",
       "urls": {
