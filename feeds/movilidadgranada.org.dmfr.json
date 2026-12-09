@@ -3,13 +3,23 @@
   "feeds": [
     {
       "id": "f-granada~es",
+      "supersedes_ids": [
+        "f-autobús~urbano~de~granada"
+      ],
       "spec": "gtfs",
       "urls": {
         "static_current": "http://movilidadgranada.org/gtfs/gtfs.zip"
       },
       "license": {
         "url": "http://movilidadgranada.org/bus_planificador.php?idioma=en"
-      }
+      },
+      "operators": [
+        {
+          "onestop_id": "o-transprober",
+          "name": "TranspRober",
+          "website": "http://www.transportesrober.com/"
+        }
+      ]
     }
   ]
 }

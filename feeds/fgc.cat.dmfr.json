@@ -3,6 +3,9 @@
   "feeds": [
     {
       "id": "f-fgc~cat",
+      "supersedes_ids": [
+        "f-ferrocarriles~de~la~generalitat~de~cataluña"
+      ],
       "spec": "gtfs",
       "urls": {
         "static_current": "https://www.fgc.cat/google/google_transit.zip"
@@ -11,12 +14,24 @@
         "spdx_identifier": "CC-BY-4.0",
         "url": "https://dadesobertes.fgc.cat/explore/dataset/gtfs_zip/information/"
       },
+      "tags": {
+        "exclude_from_global_query": "true"
+      },
       "operators": [
         {
           "onestop_id": "o-fgc~cat",
+          "supersedes_ids": [
+            "o-fgc"
+          ],
           "name": "Ferrocarrils de la Generalitat de Catalunya",
           "short_name": "FGC",
           "website": "https://www.fgc.cat/",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "FGC_",
+              "feed_onestop_id": "f-autobuses~y~trenes~en~cataluña~versión~completa"
+            }
+          ],
           "tags": {
             "wikidata_id": "Q83819"
           }

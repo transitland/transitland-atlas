@@ -83,6 +83,9 @@
     },
     {
       "id": "f-alsa~comunidad~de~madrid",
+      "supersedes_ids": [
+        "f-autobús~urbano~de~pinto"
+      ],
       "spec": "gtfs",
       "urls": {
         "static_current": "https://gtfs-source-feeds.transit.land/es-nap-2555.zip",
@@ -386,7 +389,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "1578"
+        "es_nap_fichero_id": "1578",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -537,7 +541,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "1581"
+        "es_nap_fichero_id": "1581",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -570,7 +575,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "1580"
+        "es_nap_fichero_id": "1580",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -823,7 +829,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "1579"
+        "es_nap_fichero_id": "1579",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -1032,7 +1039,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "1364"
+        "es_nap_fichero_id": "1364",
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -1067,6 +1075,9 @@
     },
     {
       "id": "f-autobús~interurbano~de~tenerife",
+      "supersedes_ids": [
+        "f-eth-tenerife~titsa"
+      ],
       "spec": "gtfs",
       "urls": {
         "static_current": "https://gtfs-source-feeds.transit.land/es-nap-1331.zip",
@@ -1092,37 +1103,14 @@
       },
       "operators": [
         {
-          "onestop_id": "o-titsa",
+          "onestop_id": "o-eth-tenerife~titsa",
+          "supersedes_ids": [
+            "o-titsa"
+          ],
           "name": "TITSA",
           "website": "http://www.titsa.com"
         }
       ]
-    },
-    {
-      "id": "f-autobús~metropolitano~barcelona",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://gtfs-source-feeds.transit.land/es-nap-1496.zip",
-        "static_historic": [
-          "https://nap.transportes.gob.es/api/Fichero/download/1496"
-        ]
-      },
-      "license": {
-        "url": "https://nap.transportes.gob.es/licencia-datos",
-        "use_without_attribution": "no",
-        "create_derived_product": "yes",
-        "commercial_use_allowed": "yes",
-        "share_alike_optional": "yes",
-        "attribution_text": "Powered by MITRAMS",
-        "attribution_instructions": "Must include attribution text and a link to https://www.transportes.gob.es/"
-      },
-      "authorization": {
-        "type": "query_param",
-        "param_name": "token"
-      },
-      "tags": {
-        "es_nap_fichero_id": "1496"
-      }
     },
     {
       "id": "f-autobús~principado~de~asturias",
@@ -1371,46 +1359,14 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "1570"
+        "es_nap_fichero_id": "1570",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
           "onestop_id": "o-transports~municipals~del~girones",
           "name": "Transports Municipals del Girones",
           "website": "http://www.girona.cat/bus/cat/index.php"
-        }
-      ]
-    },
-    {
-      "id": "f-autobús~urbano~de~granada",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://gtfs-source-feeds.transit.land/es-nap-1564.zip",
-        "static_historic": [
-          "https://nap.transportes.gob.es/api/Fichero/download/1564"
-        ]
-      },
-      "license": {
-        "url": "https://nap.transportes.gob.es/licencia-datos",
-        "use_without_attribution": "no",
-        "create_derived_product": "yes",
-        "commercial_use_allowed": "yes",
-        "share_alike_optional": "yes",
-        "attribution_text": "Powered by MITRAMS",
-        "attribution_instructions": "Must include attribution text and a link to https://www.transportes.gob.es/"
-      },
-      "authorization": {
-        "type": "query_param",
-        "param_name": "token"
-      },
-      "tags": {
-        "es_nap_fichero_id": "1564"
-      },
-      "operators": [
-        {
-          "onestop_id": "o-transprober",
-          "name": "TranspRober",
-          "website": "http://www.transportesrober.com/"
         }
       ]
     },
@@ -1449,6 +1405,9 @@
     },
     {
       "id": "f-autobús~urbano~de~las~palmas~de~gran~canaria",
+      "supersedes_ids": [
+        "f-esvpb-guaguasmunicipales"
+      ],
       "spec": "gtfs",
       "urls": {
         "static_current": "https://gtfs-source-feeds.transit.land/es-nap-1295.zip",
@@ -1474,42 +1433,12 @@
       },
       "operators": [
         {
-          "onestop_id": "o-guaguas~municipales",
+          "onestop_id": "o-esvpb-guaguasmunicipales",
+          "supersedes_ids": [
+            "o-guaguas~municipales"
+          ],
           "name": "Guaguas Municipales",
           "website": "http://www.guaguas.com"
-        }
-      ]
-    },
-    {
-      "id": "f-autobús~urbano~de~madrid",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://gtfs-source-feeds.transit.land/es-nap-1097.zip",
-        "static_historic": [
-          "https://nap.transportes.gob.es/api/Fichero/download/1097"
-        ]
-      },
-      "license": {
-        "url": "https://nap.transportes.gob.es/licencia-datos",
-        "use_without_attribution": "no",
-        "create_derived_product": "yes",
-        "commercial_use_allowed": "yes",
-        "share_alike_optional": "yes",
-        "attribution_text": "Powered by MITRAMS",
-        "attribution_instructions": "Must include attribution text and a link to https://www.transportes.gob.es/"
-      },
-      "authorization": {
-        "type": "query_param",
-        "param_name": "token"
-      },
-      "tags": {
-        "es_nap_fichero_id": "1097"
-      },
-      "operators": [
-        {
-          "onestop_id": "o-empresa~municipal~de~transportes",
-          "name": "Empresa Municipal de Transportes",
-          "website": "http://www.emtmadrid.es"
         }
       ]
     },
@@ -1536,7 +1465,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "1173"
+        "es_nap_fichero_id": "1173",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -1582,72 +1512,6 @@
           "onestop_id": "o-urbanos~de~ourense",
           "name": "Urbanos de Ourense",
           "website": "https://ourense.avanzagrupo.com/"
-        }
-      ]
-    },
-    {
-      "id": "f-autobús~urbano~de~palma~de~mallorca",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://gtfs-source-feeds.transit.land/es-nap-1495.zip",
-        "static_historic": [
-          "https://nap.transportes.gob.es/api/Fichero/download/1495"
-        ]
-      },
-      "license": {
-        "url": "https://nap.transportes.gob.es/licencia-datos",
-        "use_without_attribution": "no",
-        "create_derived_product": "yes",
-        "commercial_use_allowed": "yes",
-        "share_alike_optional": "yes",
-        "attribution_text": "Powered by MITRAMS",
-        "attribution_instructions": "Must include attribution text and a link to https://www.transportes.gob.es/"
-      },
-      "authorization": {
-        "type": "query_param",
-        "param_name": "token"
-      },
-      "tags": {
-        "es_nap_fichero_id": "1495"
-      },
-      "operators": [
-        {
-          "onestop_id": "o-empresa~municipal~de~transports~urbans~de~palma~de~mallorca",
-          "name": "Empresa Municipal de Transports Urbans de Palma de Mallorca",
-          "website": "http://www.emtpalma.cat"
-        }
-      ]
-    },
-    {
-      "id": "f-autobús~urbano~de~pinto",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://gtfs-source-feeds.transit.land/es-nap-1844.zip",
-        "static_historic": [
-          "https://nap.transportes.gob.es/api/Fichero/download/1844"
-        ]
-      },
-      "license": {
-        "url": "https://nap.transportes.gob.es/licencia-datos",
-        "use_without_attribution": "no",
-        "create_derived_product": "yes",
-        "commercial_use_allowed": "yes",
-        "share_alike_optional": "yes",
-        "attribution_text": "Powered by MITRAMS",
-        "attribution_instructions": "Must include attribution text and a link to https://www.transportes.gob.es/"
-      },
-      "authorization": {
-        "type": "query_param",
-        "param_name": "token"
-      },
-      "tags": {
-        "es_nap_fichero_id": "1844"
-      },
-      "operators": [
-        {
-          "onestop_id": "o-autómnibus~interurbanos~s~a",
-          "name": "AUTÓMNIBUS INTERURBANOS S.A",
-          "website": "https://www.aisa-grupo.com/"
         }
       ]
     },
@@ -1778,7 +1642,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "2162"
+        "es_nap_fichero_id": "2162",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -1880,7 +1745,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "2160"
+        "es_nap_fichero_id": "2160",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -2023,39 +1889,6 @@
       ]
     },
     {
-      "id": "f-autocares~lázara",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://gtfs-source-feeds.transit.land/es-nap-2072.zip",
-        "static_historic": [
-          "https://nap.transportes.gob.es/api/Fichero/download/2072"
-        ]
-      },
-      "license": {
-        "url": "https://nap.transportes.gob.es/licencia-datos",
-        "use_without_attribution": "no",
-        "create_derived_product": "yes",
-        "commercial_use_allowed": "yes",
-        "share_alike_optional": "yes",
-        "attribution_text": "Powered by MITRAMS",
-        "attribution_instructions": "Must include attribution text and a link to https://www.transportes.gob.es/"
-      },
-      "authorization": {
-        "type": "query_param",
-        "param_name": "token"
-      },
-      "tags": {
-        "es_nap_fichero_id": "2072"
-      },
-      "operators": [
-        {
-          "onestop_id": "o-ute~xg~863~lázara~rías~baixas",
-          "name": "UTE XG-863 LÁZARA-RÍAS BAIXAS",
-          "website": "https://autocareslazara.eu/"
-        }
-      ]
-    },
-    {
       "id": "f-autocares~medina",
       "spec": "gtfs",
       "urls": {
@@ -2078,7 +1911,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "2076"
+        "es_nap_fichero_id": "2076",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -2123,6 +1957,9 @@
     },
     {
       "id": "f-autocares~rías~baixas",
+      "supersedes_ids": [
+        "f-autocares~lázara"
+      ],
       "spec": "gtfs",
       "urls": {
         "static_current": "https://gtfs-source-feeds.transit.land/es-nap-1843.zip",
@@ -6261,7 +6098,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "1983"
+        "es_nap_fichero_id": "1983",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -6294,7 +6132,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "1984"
+        "es_nap_fichero_id": "1984",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -6603,7 +6442,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "1694"
+        "es_nap_fichero_id": "1694",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -6710,40 +6550,6 @@
           "name": "Empresa Malagueña de Transportes",
           "short_name": "EMT",
           "website": "http://www.emtmalaga.es"
-        }
-      ]
-    },
-    {
-      "id": "f-ezj-informaciónoficial~consorcioregionaldetransportesdemadrid",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://gtfs-source-feeds.transit.land/es-nap-1135.zip",
-        "static_historic": [
-          "http://crtm.maps.arcgis.com/sharing/rest/content/items/885399f83408473c8d815e40c5e702b7/data",
-          "https://nap.transportes.gob.es/api/Fichero/download/1135"
-        ]
-      },
-      "license": {
-        "url": "https://nap.transportes.gob.es/licencia-datos",
-        "use_without_attribution": "no",
-        "create_derived_product": "yes",
-        "commercial_use_allowed": "yes",
-        "share_alike_optional": "yes",
-        "attribution_text": "Powered by MITRAMS",
-        "attribution_instructions": "Must include attribution text and a link to https://www.transportes.gob.es/"
-      },
-      "authorization": {
-        "type": "query_param",
-        "param_name": "token"
-      },
-      "tags": {
-        "es_nap_fichero_id": "1135"
-      },
-      "operators": [
-        {
-          "onestop_id": "o-información~oficial~consorcio~regional~de~transportes~de~madrid",
-          "name": "Información oficial: Consorcio Regional de Transportes de Madrid",
-          "website": "http://www.crtm.es"
         }
       ]
     },
@@ -7127,39 +6933,6 @@
           "onestop_id": "o-ezww-dbus",
           "name": "Dbus",
           "website": "http://www.dbus.es"
-        }
-      ]
-    },
-    {
-      "id": "f-ferrocarriles~de~la~generalitat~de~cataluña",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://gtfs-source-feeds.transit.land/es-nap-1571.zip",
-        "static_historic": [
-          "https://nap.transportes.gob.es/api/Fichero/download/1571"
-        ]
-      },
-      "license": {
-        "url": "https://nap.transportes.gob.es/licencia-datos",
-        "use_without_attribution": "no",
-        "create_derived_product": "yes",
-        "commercial_use_allowed": "yes",
-        "share_alike_optional": "yes",
-        "attribution_text": "Powered by MITRAMS",
-        "attribution_instructions": "Must include attribution text and a link to https://www.transportes.gob.es/"
-      },
-      "authorization": {
-        "type": "query_param",
-        "param_name": "token"
-      },
-      "tags": {
-        "es_nap_fichero_id": "1571"
-      },
-      "operators": [
-        {
-          "onestop_id": "o-fgc",
-          "name": "FGC",
-          "website": "http://www.fgc.cat"
         }
       ]
     },
@@ -7927,7 +7700,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "2170"
+        "es_nap_fichero_id": "2170",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -8461,39 +8235,6 @@
       ]
     },
     {
-      "id": "f-renfe~media~larga~distancia~y~ave",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://gtfs-source-feeds.transit.land/es-nap-1098.zip",
-        "static_historic": [
-          "https://nap.transportes.gob.es/api/Fichero/download/1098"
-        ]
-      },
-      "license": {
-        "url": "https://nap.transportes.gob.es/licencia-datos",
-        "use_without_attribution": "no",
-        "create_derived_product": "yes",
-        "commercial_use_allowed": "yes",
-        "share_alike_optional": "yes",
-        "attribution_text": "Powered by MITRAMS",
-        "attribution_instructions": "Must include attribution text and a link to https://www.transportes.gob.es/"
-      },
-      "authorization": {
-        "type": "query_param",
-        "param_name": "token"
-      },
-      "tags": {
-        "es_nap_fichero_id": "1098"
-      },
-      "operators": [
-        {
-          "onestop_id": "o-renfe~operadora",
-          "name": "RENFE OPERADORA",
-          "website": "http://www.renfe.com"
-        }
-      ]
-    },
-    {
       "id": "f-reus~transport",
       "spec": "gtfs",
       "urls": {
@@ -8516,7 +8257,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "1788"
+        "es_nap_fichero_id": "1788",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -8581,7 +8323,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "2202"
+        "es_nap_fichero_id": "2202",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -8614,7 +8357,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "2203"
+        "es_nap_fichero_id": "2203",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -8680,7 +8424,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "2172"
+        "es_nap_fichero_id": "2172",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -8713,7 +8458,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "2173"
+        "es_nap_fichero_id": "2173",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -8746,7 +8492,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "2204"
+        "es_nap_fichero_id": "2204",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -8779,7 +8526,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "2205"
+        "es_nap_fichero_id": "2205",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -8812,7 +8560,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "2169"
+        "es_nap_fichero_id": "2169",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -8932,7 +8681,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "1576"
+        "es_nap_fichero_id": "1576",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -9167,7 +8917,8 @@
         "param_name": "token"
       },
       "tags": {
-        "es_nap_fichero_id": "2171"
+        "es_nap_fichero_id": "2171",
+        "exclude_from_global_query": "true"
       },
       "operators": [
         {
@@ -9362,65 +9113,6 @@
       ]
     },
     {
-      "id": "f-transporte~metropolitano~de~barcelona~bus~y~metro",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://gtfs-source-feeds.transit.land/es-nap-1328.zip",
-        "static_historic": [
-          "https://nap.transportes.gob.es/api/Fichero/download/1328"
-        ]
-      },
-      "license": {
-        "url": "https://nap.transportes.gob.es/licencia-datos",
-        "use_without_attribution": "no",
-        "create_derived_product": "yes",
-        "commercial_use_allowed": "yes",
-        "share_alike_optional": "yes",
-        "attribution_text": "Powered by MITRAMS",
-        "attribution_instructions": "Must include attribution text and a link to https://www.transportes.gob.es/"
-      },
-      "authorization": {
-        "type": "query_param",
-        "param_name": "token"
-      },
-      "tags": {
-        "es_nap_fichero_id": "1328"
-      },
-      "operators": [
-        {
-          "onestop_id": "o-tmb",
-          "name": "TMB",
-          "website": "https://www.tmb.cat"
-        }
-      ]
-    },
-    {
-      "id": "f-transporte~público~de~la~isla~de~mallorca",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://gtfs-source-feeds.transit.land/es-nap-1272.zip",
-        "static_historic": [
-          "https://nap.transportes.gob.es/api/Fichero/download/1272"
-        ]
-      },
-      "license": {
-        "url": "https://nap.transportes.gob.es/licencia-datos",
-        "use_without_attribution": "no",
-        "create_derived_product": "yes",
-        "commercial_use_allowed": "yes",
-        "share_alike_optional": "yes",
-        "attribution_text": "Powered by MITRAMS",
-        "attribution_instructions": "Must include attribution text and a link to https://www.transportes.gob.es/"
-      },
-      "authorization": {
-        "type": "query_param",
-        "param_name": "token"
-      },
-      "tags": {
-        "es_nap_fichero_id": "1272"
-      }
-    },
-    {
       "id": "f-transporte~rural~del~gobierno~de~la~rioja",
       "spec": "gtfs",
       "urls": {
@@ -9455,6 +9147,9 @@
     },
     {
       "id": "f-transporte~urbano~de~zaragoza",
+      "supersedes_ids": [
+        "f-tranvía~de~zaragoza"
+      ],
       "spec": "gtfs",
       "urls": {
         "static_current": "https://gtfs-source-feeds.transit.land/es-nap-1176.zip",
@@ -9477,7 +9172,19 @@
       },
       "tags": {
         "es_nap_fichero_id": "1176"
-      }
+      },
+      "operators": [
+        {
+          "onestop_id": "o-tranvias~urbanos~de~zaragoza~s~l",
+          "name": "Tranvias Urbanos de Zaragoza S.L.",
+          "website": "http://www.tranviasdezaragoza.es",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "11"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "f-transport~for~london",
@@ -9529,105 +9236,6 @@
           "onestop_id": "o-tranvia~de~murcia",
           "name": "Tranvia de Murcia",
           "website": "http://www.tranviademurcia.es"
-        }
-      ]
-    },
-    {
-      "id": "f-tranvía~de~zaragoza",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://gtfs-source-feeds.transit.land/es-nap-1687.zip",
-        "static_historic": [
-          "https://nap.transportes.gob.es/api/Fichero/download/1687"
-        ]
-      },
-      "license": {
-        "url": "https://nap.transportes.gob.es/licencia-datos",
-        "use_without_attribution": "no",
-        "create_derived_product": "yes",
-        "commercial_use_allowed": "yes",
-        "share_alike_optional": "yes",
-        "attribution_text": "Powered by MITRAMS",
-        "attribution_instructions": "Must include attribution text and a link to https://www.transportes.gob.es/"
-      },
-      "authorization": {
-        "type": "query_param",
-        "param_name": "token"
-      },
-      "tags": {
-        "es_nap_fichero_id": "1687"
-      },
-      "operators": [
-        {
-          "onestop_id": "o-tranvias~urbanos~de~zaragoza~s~l",
-          "name": "Tranvias Urbanos de Zaragoza S.L.",
-          "website": "http://www.tranviasdezaragoza.es"
-        }
-      ]
-    },
-    {
-      "id": "f-tranvía~metropolitano~barcelona",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://gtfs-source-feeds.transit.land/es-nap-1329.zip",
-        "static_historic": [
-          "https://nap.transportes.gob.es/api/Fichero/download/1329"
-        ]
-      },
-      "license": {
-        "url": "https://nap.transportes.gob.es/licencia-datos",
-        "use_without_attribution": "no",
-        "create_derived_product": "yes",
-        "commercial_use_allowed": "yes",
-        "share_alike_optional": "yes",
-        "attribution_text": "Powered by MITRAMS",
-        "attribution_instructions": "Must include attribution text and a link to https://www.transportes.gob.es/"
-      },
-      "authorization": {
-        "type": "query_param",
-        "param_name": "token"
-      },
-      "tags": {
-        "es_nap_fichero_id": "1329"
-      },
-      "operators": [
-        {
-          "onestop_id": "o-trambaix",
-          "name": "TRAMBAIX",
-          "website": "http://www.tram.cat"
-        }
-      ]
-    },
-    {
-      "id": "f-tranvía~metropolitano~besós~barcelona",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://gtfs-source-feeds.transit.land/es-nap-1330.zip",
-        "static_historic": [
-          "https://nap.transportes.gob.es/api/Fichero/download/1330"
-        ]
-      },
-      "license": {
-        "url": "https://nap.transportes.gob.es/licencia-datos",
-        "use_without_attribution": "no",
-        "create_derived_product": "yes",
-        "commercial_use_allowed": "yes",
-        "share_alike_optional": "yes",
-        "attribution_text": "Powered by MITRAMS",
-        "attribution_instructions": "Must include attribution text and a link to https://www.transportes.gob.es/"
-      },
-      "authorization": {
-        "type": "query_param",
-        "param_name": "token"
-      },
-      "tags": {
-        "es_nap_fichero_id": "1330"
-      },
-      "operators": [
-        {
-          "onestop_id": "o-trambesòs",
-          "name": "TRAMBESÒS",
-          "website": "http://www.tram.cat"
         }
       ]
     },
@@ -10583,12 +10191,7 @@
       ],
       "name": "Consorcio Regional de Transportes de Madrid",
       "short_name": "CRTM",
-      "website": "https://www.crtm.es",
-      "associated_feeds": [
-        {
-          "feed_onestop_id": "f-ezj-informaciónoficial~consorcioregionaldetransportesdemadrid"
-        }
-      ]
+      "website": "https://www.crtm.es"
     },
     {
       "onestop_id": "o-w21z-gas",
