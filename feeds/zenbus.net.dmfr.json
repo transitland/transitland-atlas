@@ -626,27 +626,6 @@
       }
     },
     {
-      "id": "f-zenbus~coeur~de~tarentaise",
-      "spec": "gtfs",
-      "urls": {
-        "static_historic": [
-          "https://zenbus.net/gtfs/static/download.zip?dataset=coeur-de-tarentaise"
-        ]
-      },
-      "license": {
-        "spdx_identifier": "ODbL-1.0",
-        "url": "http://opendatacommons.org/licenses/odbl/summary/",
-        "share_alike_optional": "no"
-      },
-      "operators": [
-        {
-          "onestop_id": "o-zenbus~coeur~de~tarentaise",
-          "name": "Navettes Coeur de Tarentaise",
-          "website": "https://coeurdetarentaise.fr/mobilite/"
-        }
-      ]
-    },
-    {
       "id": "f-zenbus~granville~rt",
       "spec": "gtfs-rt",
       "urls": {
@@ -1607,6 +1586,9 @@
     },
     {
       "id": "f-zenbus~verdun",
+      "supersedes_ids": [
+        "f-rezo~seau~dugrandverdun~fr"
+      ],
       "spec": "gtfs",
       "urls": {
         "static_current": "https://zenbus.net/gtfs/static/download.zip?dataset=verdun-rezo"
@@ -1619,6 +1601,9 @@
       "operators": [
         {
           "onestop_id": "o-zenbus~verdun",
+          "supersedes_ids": [
+            "o-u0ez-rezo"
+          ],
           "name": "Rezo Grand Verdun",
           "website": "https://www.rezo-grandverdun.fr/",
           "associated_feeds": [
@@ -1631,6 +1616,9 @@
     },
     {
       "id": "f-zenbus~verdun~rt",
+      "supersedes_ids": [
+        "f-rezo~seau~dugrandverdun~fr~rt"
+      ],
       "spec": "gtfs-rt",
       "urls": {
         "realtime_vehicle_positions": "https://zenbus.net/gtfs/rt/poll.proto?dataset=verdun-rezo&file=vp",

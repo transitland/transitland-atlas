@@ -35,17 +35,6 @@
       }
     },
     {
-      "id": "f-abalanina~seau~balanina~fr",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://www.data.gouv.fr/api/1/datasets/r/f88c086a-4fe1-4af1-a027-f809d4422b65"
-      },
-      "license": {
-        "spdx_identifier": "etalab-2.0",
-        "url": "https://transport.data.gouv.fr/datasets/gtfs-transport-horaires-des-lignes-de-la-communaute-dile-rousse-balagne-a-balanina"
-      }
-    },
-    {
       "id": "f-agglobus~rodez~fr",
       "spec": "gtfs",
       "urls": {
@@ -179,14 +168,19 @@
       "id": "f-alternéo~reunion",
       "spec": "gtfs",
       "urls": {
-        "static_current": "https://transport.data.gouv.fr/resources/80676/download",
+        "static_current": "https://www.data.gouv.fr/api/1/datasets/r/6fee690a-f80c-4083-ac19-34341b864fe8",
         "static_historic": [
+          "https://transport.data.gouv.fr/resources/80676/download",
           "https://www.data.gouv.fr/fr/datasets/r/b3cb4731-a954-4e77-b9f4-80bd36da3281"
         ]
       },
       "license": {
         "spdx_identifier": "etalab-2.0",
         "url": "https://transport.data.gouv.fr/datasets/donnees-du-reseau-alterneo"
+      },
+      "tags": {
+        "udata_dataset": "donnees-du-reseau-alterneo",
+        "udata_host": "www.data.gouv.fr"
       },
       "operators": [
         {
@@ -233,6 +227,9 @@
       "license": {
         "spdx_identifier": "etalab-2.0",
         "url": "https://transport.data.gouv.fr/datasets/offre-de-transports-urbain-du-reseau-amelys-gtfs"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -442,6 +439,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/offre-de-transport-cobas",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -463,11 +463,18 @@
       "id": "f-brittanyferries~fr",
       "spec": "gtfs",
       "urls": {
-        "static_current": "https://transport.data.gouv.fr/resources/83427/download"
+        "static_current": "https://www.data.gouv.fr/api/1/datasets/r/2b1461b3-da9c-42ad-92b9-ea78b198ff0c",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/83427/download"
+        ]
       },
       "license": {
         "spdx_identifier": "etalab-2.0",
         "url": "https://transport.data.gouv.fr/datasets/horaires-des-traversees-brittany-ferries"
+      },
+      "tags": {
+        "udata_dataset": "horaires-des-traversees-brittany-ferries",
+        "udata_host": "www.data.gouv.fr"
       },
       "operators": [
         {
@@ -531,6 +538,21 @@
       }
     },
     {
+      "id": "f-cable~courchevel~fr",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.data.gouv.fr/api/1/datasets/r/a61e0a07-2dfe-4d53-a8e5-46e6d36bcc63"
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/transport-urbain-par-cable-courchevel-hiver-2026-2027"
+      },
+      "tags": {
+        "udata_dataset": "transport-urbain-par-cable-courchevel-hiver-2026-2027",
+        "udata_host": "www.data.gouv.fr"
+      }
+    },
+    {
       "id": "f-carsdelbos~seau~figeac~fr",
       "spec": "gtfs",
       "urls": {
@@ -574,6 +596,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-des-reseaux-naq-cor-nva-m-1",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -586,6 +611,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-des-reseaux-naq-cre-nva-m-1",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -598,6 +626,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-des-reseaux-naq-vie-nva-m-1",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -1053,6 +1084,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-des-reseaux-naq-vdg-nva-m-1",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -1627,6 +1661,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-des-reseaux-naq-bri-nva-m-1",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -1844,6 +1881,35 @@
           "tags": {
             "wikidata_id": "Q3315680"
           }
+        }
+      ]
+    },
+    {
+      "id": "f-mocacommunautdecommunescauxaustreberthe~seau~moca",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.data.gouv.fr/api/1/datasets/r/71bdaa04-56e9-4257-8595-6d37fb874da0",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/82309/download"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/moca-communaute-de-communes-caux-austreberthe"
+      },
+      "tags": {
+        "udata_dataset": "moca-communaute-de-communes-caux-austreberthe",
+        "udata_host": "www.data.gouv.fr"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-u0b9v-mocacommunautédecommunescauxaustreberthe",
+          "name": "MOCA (Communauté de Communes Caux Austreberthe)",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-mocacommunautdecommunescauxaustreberthe~seau~moca~rt"
+            }
+          ]
         }
       ]
     },
@@ -2450,6 +2516,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-des-reseaux-naq-per-nva-m-1",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -2498,6 +2567,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-des-reseaux-naq-roc-nva-m-1",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
@@ -2533,6 +2605,24 @@
       "license": {
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/horaires-theoriques-et-temps-reel-du-reseau-de-transports-beemob-beziers-mediterranee"
+      }
+    },
+    {
+      "id": "f-red~seau~fr",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.data.gouv.fr/api/1/datasets/r/f395ec2c-2fab-4f96-bab9-404059d99fe8",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/83512/download"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/reseau-urbain-de-redon-agglomeration"
+      },
+      "tags": {
+        "udata_dataset": "reseau-urbain-de-redon-agglomeration",
+        "udata_host": "www.data.gouv.fr"
       }
     },
     {
@@ -2657,6 +2747,27 @@
       },
       "license": {
         "url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-gtfs-du-reseau-routier-regional-de-transport-scolaire-02-aisne"
+      }
+    },
+    {
+      "id": "f-rhdf59p3b~seau~arc~fr",
+      "supersedes_ids": [
+        "f-hauts~de~france~du~nord~3b"
+      ],
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://www.data.gouv.fr/api/1/datasets/r/48be17b9-ac1d-48c2-b7c8-58afa1bc41d0",
+        "static_historic": [
+          "https://transport.data.gouv.fr/resources/83396/download"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "etalab-2.0",
+        "url": "https://transport.data.gouv.fr/datasets/gtfs-reseau-arc-en-ciel-secteur-nord-perimetre-caudresis-catesis"
+      },
+      "tags": {
+        "udata_dataset": "gtfs-reseau-arc-en-ciel-secteur-nord-perimetre-caudresis-catesis",
+        "udata_host": "www.data.gouv.fr"
       }
     },
     {
@@ -3846,6 +3957,9 @@
         "spdx_identifier": "ODbL-1.0",
         "url": "https://transport.data.gouv.fr/datasets/arrets-horaires-et-parcours-theoriques-des-reseaux-naq-mdm-nva-m-1",
         "share_alike_optional": "no"
+      },
+      "tags": {
+        "exclude_from_global_query": "true"
       }
     },
     {
