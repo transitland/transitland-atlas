@@ -59,6 +59,7 @@ EXCLUDED_FICHERO_IDS = {
     "1711": "VAC-231 Madrid-Piedrabuena-Agudo: expired 2023, not republished",
     "1712": "VAC-245 Huesca-Barcelona: expired 2024, not republished",
     "1713": "VAC-124 Huesca-Lleida: expired 2024, not republished",
+    "2059": "Cataluña versión simplificada: a strict subset of the versión completa (2060)",
 }
 
 # API configuration
