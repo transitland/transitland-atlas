@@ -85,32 +85,12 @@
           ]
         },
         {
-          "onestop_id": "o-buss",
-          "name": "BUSS (Saintes)",
-          "website": "https://www.buss-saintes.com",
-          "associated_feeds": [
-            {
-              "gtfs_agency_id": "CA_SAINTES:Operator:RDSAINTES"
-            }
-          ]
-        },
-        {
           "onestop_id": "o-cali",
           "name": "La Cali (Libourne)",
           "website": "https://www.calibus.fr",
           "associated_feeds": [
             {
               "gtfs_agency_id": "CA_DU_LIBOURNAIS:Operator:Calibus (Libourne)"
-            }
-          ]
-        },
-        {
-          "onestop_id": "o-carabus",
-          "name": "Carabus (Royan Atlantique)",
-          "website": "http://www.carabus-transport.com",
-          "associated_feeds": [
-            {
-              "gtfs_agency_id": "CA_ROYAN_ATLANTIQUE:Operator:TDRA"
             }
           ]
         },
@@ -149,11 +129,17 @@
         },
         {
           "onestop_id": "o-correze~cars~regionaux",
+          "supersedes_ids": [
+            "o-u01-carsrégionaux19~correze"
+          ],
           "name": "Cars Régionaux 19 - Correze",
           "website": "https://www.nouvelle-aquitaine.fr",
           "associated_feeds": [
             {
               "gtfs_agency_id": "CORREZE:Operator:19"
+            },
+            {
+              "feed_onestop_id": "f-carsrgionaux19correze~seau~interurbain"
             }
           ]
         },
@@ -169,11 +155,17 @@
         },
         {
           "onestop_id": "o-creuse~cars~regionaux",
+          "supersedes_ids": [
+            "o-u01-carsrégionaux23~creuse"
+          ],
           "name": "Cars Régionaux 23 - Creuse",
           "website": "https://faure-autocars-19.com",
           "associated_feeds": [
             {
               "gtfs_agency_id": "CREUSE:Operator:23"
+            },
+            {
+              "feed_onestop_id": "f-carsrgionaux23creuse~seau~interurbain"
             }
           ]
         },
@@ -199,11 +191,17 @@
         },
         {
           "onestop_id": "o-evalys~mobilites",
+          "supersedes_ids": [
+            "o-spbh-evalysmobilitesvaldegaronne"
+          ],
           "name": "Evalys Mobilites (Val de Garonne)",
           "website": "https://www.evalys-mobilites.fr",
           "associated_feeds": [
             {
               "gtfs_agency_id": "CA_VAL_DE_GARONNE:Operator:1"
+            },
+            {
+              "feed_onestop_id": "f-evalysvaldegaronne~seau~evalys"
             }
           ]
         },
@@ -229,11 +227,17 @@
         },
         {
           "onestop_id": "o-idelis",
+          "supersedes_ids": [
+            "o-ezxw-idelispau"
+          ],
           "name": "IDELIS (Pau)",
           "website": "https://www.idelis.fr",
           "associated_feeds": [
             {
               "gtfs_agency_id": "CA_PAU_BEARN_PYRENEES:Operator:IDE_PlEsp1"
+            },
+            {
+              "feed_onestop_id": "f-pau~béarn~pyrénées"
             }
           ]
         },
@@ -249,11 +253,17 @@
         },
         {
           "onestop_id": "o-libeo",
+          "supersedes_ids": [
+            "o-u010-libeobrive"
+          ],
           "name": "Libeo (Brive)",
           "website": "https://www.libeo-brive.fr",
           "associated_feeds": [
             {
               "gtfs_agency_id": "CA_BASSIN_DE_BRIVE:Operator:1"
+            },
+            {
+              "feed_onestop_id": "f-libeobrive~seau~lib~fr"
             }
           ]
         },
@@ -279,11 +289,17 @@
         },
         {
           "onestop_id": "o-peribus",
+          "supersedes_ids": [
+            "o-u008-périmouvgrandperigueux"
+          ],
           "name": "Peribus (Grand Perigueux)",
           "website": "https://peribus.grandperigueux.fr",
           "associated_feeds": [
             {
               "gtfs_agency_id": "CA_GRAND_PERIGUEUX:Operator:1"
+            },
+            {
+              "feed_onestop_id": "f-primouvgrandperigueux~seau~ribus"
             }
           ]
         },
@@ -309,11 +325,17 @@
         },
         {
           "onestop_id": "o-rbus",
+          "supersedes_ids": [
+            "o-gbpm-rbusrochefortocéan"
+          ],
           "name": "R'bus (Rochefort Océan)",
           "website": "https://www.rbus-transport.com",
           "associated_feeds": [
             {
               "gtfs_agency_id": "CA_ROCHEFORT_OCEAN:Operator:RBUS"
+            },
+            {
+              "feed_onestop_id": "f-rbusrochefortocan~seau~bus~fr"
             }
           ]
         },
@@ -360,11 +382,17 @@
         },
         {
           "onestop_id": "o-tma",
+          "supersedes_ids": [
+            "o-ezz9s-tmamontdemarsan"
+          ],
           "name": "TMA (Mont de Marsan)",
           "website": "https://www.reseautma.com",
           "associated_feeds": [
             {
               "gtfs_agency_id": "CA_DU_MARSAN:Operator:M2M"
+            },
+            {
+              "feed_onestop_id": "f-tmamontdemarsan~seau~tma~fr"
             }
           ]
         },
@@ -420,24 +448,17 @@
         },
         {
           "onestop_id": "o-vienne~cars~regionaux",
+          "supersedes_ids": [
+            "o-u02-carsrégionaux86~vienne"
+          ],
           "name": "Cars Régionaux 86 - Vienne",
           "website": "https://www.nouvelle-aquitaine.fr",
           "associated_feeds": [
             {
               "gtfs_agency_id": "VIENNE:Operator:86"
-            }
-          ]
-        },
-        {
-          "onestop_id": "o-vitalis",
-          "name": "Vitalis (Grand Poitiers)",
-          "website": "http://www.vitalis-poitiers.fr",
-          "associated_feeds": [
-            {
-              "gtfs_agency_id": "GRAND_POITIERS:Operator:1"
             },
             {
-              "gtfs_agency_id": "GRAND_POITIERS:Operator:2"
+              "feed_onestop_id": "f-carsrgionaux86vienne~seau~interurbain"
             }
           ]
         },

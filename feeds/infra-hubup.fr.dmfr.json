@@ -153,9 +153,16 @@
       "operators": [
         {
           "onestop_id": "o-zenbus~toutenbus",
+          "supersedes_ids": [
+            "o-spgj-aubenas~toutenbus"
+          ],
           "name": "Tout'enbus",
           "website": "https://www.toutenbus.fr/",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "AUBENAS:Network:1:LOC",
+              "feed_onestop_id": "f-auvergne~rhône~alpes~oùra"
+            },
             {
               "feed_onestop_id": "f-zenbus~toutenbus~rt"
             }

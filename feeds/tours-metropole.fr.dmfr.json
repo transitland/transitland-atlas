@@ -17,10 +17,17 @@
       "operators": [
         {
           "onestop_id": "o-filbleu~tours~fr",
+          "supersedes_ids": [
+            "o-u02m-filbleutours"
+          ],
           "name": "Syndicat des Mobilités de Touraine",
           "short_name": "Fil Bleu",
           "website": "https://www.filbleu.fr/",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "TOURS:Operator:1",
+              "feed_onestop_id": "f-filbleutours~agr~gat~fr"
+            },
             {
               "feed_onestop_id": "f-filbleu~tours~fr~rt"
             }

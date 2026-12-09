@@ -350,9 +350,16 @@
       "operators": [
         {
           "onestop_id": "o-zenbus~arche",
+          "supersedes_ids": [
+            "o-u052-tain~tournon~archeagglolebus"
+          ],
           "name": "Transport Arche",
           "website": "https://www.archeagglo.fr/vivre-ici/transport-mobilite/",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "TAINxTOURNON:Network:1:LOC",
+              "feed_onestop_id": "f-auvergne~rhône~alpes~oùra"
+            },
             {
               "feed_onestop_id": "f-zenbus~arche~rt"
             }
@@ -1026,9 +1033,16 @@
       "operators": [
         {
           "onestop_id": "o-zenbus~oloron~sainte~marie",
+          "supersedes_ids": [
+            "o-ezxtd-navetteurbaine~oloronsainte~marieccduhaut~béarn"
+          ],
           "name": "Navette Oloron Sainte-Marie",
           "website": "https://www.hautbearn.fr/vivre-habiter/se-deplacer/navette-oloron-sainte-marie",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "CA_HAUT_BEARN:Operator:TPO",
+              "feed_onestop_id": "f-naq~pigma"
+            },
             {
               "feed_onestop_id": "f-zenbus~oloron~sainte~marie~rt"
             }
@@ -1181,9 +1195,16 @@
       "operators": [
         {
           "onestop_id": "o-zenbus~saintes",
+          "supersedes_ids": [
+            "o-buss"
+          ],
           "name": "Buss",
           "website": "https://www.buss-saintes.com/",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "CA_SAINTES:Operator:RDSAINTES",
+              "feed_onestop_id": "f-naq~pigma"
+            },
             {
               "feed_onestop_id": "f-zenbus~saintes~rt"
             }

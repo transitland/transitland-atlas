@@ -17,13 +17,29 @@
       "operators": [
         {
           "onestop_id": "o-grand~poitiers~vitalis",
-          "name": "VITALIS",
+          "supersedes_ids": [
+            "o-vitalis",
+            "o-u02-flexe~bus"
+          ],
+          "name": "Vitalis",
+          "website": "http://www.vitalis-poitiers.fr",
           "associated_feeds": [
             {
               "gtfs_agency_id": "1"
             },
             {
+              "gtfs_agency_id": "2"
+            },
+            {
               "feed_onestop_id": "f-grand~poitiers~vitalis~rt"
+            },
+            {
+              "gtfs_agency_id": "GRAND_POITIERS:Operator:1",
+              "feed_onestop_id": "f-naq~pigma"
+            },
+            {
+              "gtfs_agency_id": "GRAND_POITIERS:Operator:2",
+              "feed_onestop_id": "f-naq~pigma"
             }
           ],
           "tags": {

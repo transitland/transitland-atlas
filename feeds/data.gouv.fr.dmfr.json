@@ -442,7 +442,22 @@
       },
       "tags": {
         "exclude_from_global_query": "true"
-      }
+      },
+      "operators": [
+        {
+          "onestop_id": "o-ezzj-baia",
+          "supersedes_ids": [
+            "o-ezzj-baiaarcachon"
+          ],
+          "name": "Baïa",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "COBAS:Operator:BAIA",
+              "feed_onestop_id": "f-naq~pigma"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "f-bluelines~martinique~fr",
@@ -749,8 +764,15 @@
       "operators": [
         {
           "onestop_id": "o-u0hv-chamonixmobilite",
+          "supersedes_ids": [
+            "o-u0hv-chamonix~chamonixbus"
+          ],
           "name": "Chamonix Mobilite",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "CHAMONIX:Network:1:LOC",
+              "feed_onestop_id": "f-auvergne~rhône~alpes~oùra"
+            },
             {
               "feed_onestop_id": "f-chamonix~bus~rt"
             }
@@ -1168,8 +1190,15 @@
       "operators": [
         {
           "onestop_id": "o-gbmy-glazgo",
+          "supersedes_ids": [
+            "o-gbt2-réseaucoralieconcarneaucor"
+          ],
           "name": "GLAZGO",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "CORALIE",
+              "feed_onestop_id": "f-gbwc-mobibreizh"
+            },
             {
               "feed_onestop_id": "f-glazgo~seau~fr~rt"
             }
@@ -1297,11 +1326,21 @@
       "operators": [
         {
           "onestop_id": "o-ibus~bernay~fr",
+          "supersedes_ids": [
+            "o-bernay"
+          ],
           "name": "I'Bus",
           "website": "https://www.keolisnormandieseine.fr/fr/",
           "associated_feeds": [
             {
               "feed_onestop_id": "f-ibus~bernay~fr~rt"
+            },
+            {
+              "gtfs_agency_id": "ATOUMOD014:Network:014:LOC",
+              "feed_onestop_id": "f-sp9x-normandie"
+            },
+            {
+              "feed_onestop_id": "f-zenbus~bernay~rt"
             }
           ]
         }
@@ -1501,8 +1540,15 @@
       "operators": [
         {
           "onestop_id": "o-gbqp-kicéo",
+          "supersedes_ids": [
+            "o-gbqp-kicéovannesagglomération"
+          ],
           "name": "Kicéo",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "KICEO",
+              "feed_onestop_id": "f-gbwc-mobibreizh"
+            },
             {
               "feed_onestop_id": "f-kico~seau~kic~fr~rt"
             }
@@ -1824,8 +1870,15 @@
       "operators": [
         {
           "onestop_id": "o-gbws-mat",
+          "supersedes_ids": [
+            "o-gbws-matstmaloagglomération"
+          ],
           "name": "MAT",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "MAT",
+              "feed_onestop_id": "f-gbwc-mobibreizh"
+            },
             {
               "feed_onestop_id": "f-mat~seau~fr~rt"
             }
@@ -1904,10 +1957,17 @@
       "operators": [
         {
           "onestop_id": "o-u0b9v-mocacommunautédecommunescauxaustreberthe",
+          "supersedes_ids": [
+            "o-u0b9v-mocapavillyvillers~ecallesbarentin"
+          ],
           "name": "MOCA (Communauté de Communes Caux Austreberthe)",
           "associated_feeds": [
             {
               "feed_onestop_id": "f-mocacommunautdecommunescauxaustreberthe~seau~moca~rt"
+            },
+            {
+              "gtfs_agency_id": "ATOUMOD041:Network:041:LOC",
+              "feed_onestop_id": "f-sp9x-normandie"
             }
           ]
         }
@@ -1960,8 +2020,15 @@
       "operators": [
         {
           "onestop_id": "o-u02zb-moveterritoiresvendômois",
+          "supersedes_ids": [
+            "o-u02x-moveterritoiresvendômois"
+          ],
           "name": "MOVE",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "VENDOME:Operator:MOVE",
+              "feed_onestop_id": "f-filbleutours~agr~gat~fr"
+            },
             {
               "feed_onestop_id": "f-moveterritoiresvendmois~seau~move~rt"
             }
@@ -2451,8 +2518,15 @@
       "operators": [
         {
           "onestop_id": "o-gbtc-pondibus",
+          "supersedes_ids": [
+            "o-gbwc-mobibreizh-pondibusetmoovipontivy"
+          ],
           "name": "Pondibus",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "PONDIBUS",
+              "feed_onestop_id": "f-gbwc-mobibreizh"
+            },
             {
               "feed_onestop_id": "f-pondibus~seau~pontivy~fr~rt"
             }
@@ -2535,8 +2609,15 @@
       "operators": [
         {
           "onestop_id": "o-gbt1-qub",
+          "supersedes_ids": [
+            "o-gbt1-qubquimperurbain"
+          ],
           "name": "QUB",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "QUB",
+              "feed_onestop_id": "f-gbwc-mobibreizh"
+            },
             {
               "feed_onestop_id": "f-qub~seau~fr~rt"
             }
@@ -2648,8 +2729,15 @@
       "operators": [
         {
           "onestop_id": "o-u01z-maelis",
+          "supersedes_ids": [
+            "o-u01zd-montlucon~maelis"
+          ],
           "name": "Maelis",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "MONTLUCON:Network:1:LOC",
+              "feed_onestop_id": "f-auvergne~rhône~alpes~oùra"
+            },
             {
               "feed_onestop_id": "f-reseau~maelis~montlucon~communaute~rt"
             }
@@ -2955,10 +3043,18 @@
       "operators": [
         {
           "onestop_id": "o-semop~seau~rezo~fr",
-          "name": "REZO'BUS",
+          "supersedes_ids": [
+            "o-bolbec"
+          ],
+          "name": "Rézo'Bus",
+          "website": "https://cauxseine.fr",
           "associated_feeds": [
             {
               "feed_onestop_id": "f-semop~seau~rezo~fr~rt"
+            },
+            {
+              "gtfs_agency_id": "ATOUMOD019:Network:019:LOC",
+              "feed_onestop_id": "f-sp9x-normandie"
             }
           ]
         }
@@ -3171,29 +3267,6 @@
           ]
         },
         {
-          "onestop_id": "o-bernay",
-          "name": "BMOB (ville de Bernay)",
-          "website": "http://www.bernay27.fr",
-          "associated_feeds": [
-            {
-              "gtfs_agency_id": "ATOUMOD014:Network:014:LOC"
-            },
-            {
-              "feed_onestop_id": "f-zenbus~bernay~rt"
-            }
-          ]
-        },
-        {
-          "onestop_id": "o-bolbec",
-          "name": "Rezo'Bus (Caux Seine Agglo)",
-          "website": "https://cauxseine.fr",
-          "associated_feeds": [
-            {
-              "gtfs_agency_id": "ATOUMOD019:Network:019:LOC"
-            }
-          ]
-        },
-        {
           "onestop_id": "o-bybus",
           "name": "Bybus (Ville de Bayeux)",
           "website": "https://www.bayeux.fr",
@@ -3228,11 +3301,17 @@
         },
         {
           "onestop_id": "o-ca~amibus",
+          "supersedes_ids": [
+            "o-gbxmg-tivaurbainintercomdelavireaunoireau"
+          ],
           "name": "Amibus (Communauté de Commune de Vire)",
           "website": "https://www.virenormandie.fr",
           "associated_feeds": [
             {
               "gtfs_agency_id": "ATOUMOD101:Network:101:LOC"
+            },
+            {
+              "feed_onestop_id": "f-amibusintercomdelavireaunoireau~seau~amibus"
             }
           ]
         },
@@ -3575,8 +3654,15 @@
       "operators": [
         {
           "onestop_id": "o-gbx5h-surf",
+          "supersedes_ids": [
+            "o-gbx5h-surffougères"
+          ],
           "name": "SURF",
           "associated_feeds": [
+            {
+              "gtfs_agency_id": "SURF",
+              "feed_onestop_id": "f-gbwc-mobibreizh"
+            },
             {
               "feed_onestop_id": "f-surf~seau~fr~rt"
             }
