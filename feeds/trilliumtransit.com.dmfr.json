@@ -3743,40 +3743,6 @@
       ]
     },
     {
-      "id": "f-drke-ninetown~connecticut~us",
-      "supersedes_ids": [
-        "f-middletown~ct~us"
-      ],
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://data.trilliumtransit.com/gtfs/ninetown-connecticut-us/ninetown-connecticut-us.zip"
-      },
-      "license": {
-        "use_without_attribution": "yes",
-        "create_derived_product": "yes"
-      },
-      "operators": [
-        {
-          "onestop_id": "o-drke-9towntransit",
-          "supersedes_ids": [
-            "o-middletown~ct~us"
-          ],
-          "name": "Estuary Transit District",
-          "short_name": "River Valley Transit (RVT)",
-          "website": "https://rivervalleytransit.com/",
-          "associated_feeds": [
-            {
-              "feed_onestop_id": "f-drke-ninetown~connecticut~us~flex"
-            }
-          ],
-          "tags": {
-            "us_ntd_id": "10140",
-            "wikidata_id": "Q5401887"
-          }
-        }
-      ]
-    },
-    {
       "id": "f-drke-ninetown~connecticut~us~flex",
       "spec": "gtfs",
       "urls": {
@@ -5972,10 +5938,44 @@
     },
     {
       "id": "f-rivervalley~ct~us",
+      "supersedes_ids": [
+        "f-drke-ninetown~connecticut~us",
+        "f-middletown~ct~us"
+      ],
       "spec": "gtfs",
       "urls": {
-        "static_current": "https://data.trilliumtransit.com/gtfs/rivervalley-ct-us/rivervalley-ct-us.zip"
-      }
+        "static_current": "https://data.trilliumtransit.com/gtfs/ninetown-connecticut-us/ninetown-connecticut-us.zip",
+        "static_historic": [
+          "https://data.trilliumtransit.com/gtfs/rivervalley-ct-us/rivervalley-ct-us.zip"
+        ]
+      },
+      "license": {
+        "use_without_attribution": "yes",
+        "create_derived_product": "yes"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-drke-9towntransit",
+          "supersedes_ids": [
+            "o-middletown~ct~us"
+          ],
+          "name": "Estuary Transit District",
+          "short_name": "River Valley Transit (RVT)",
+          "website": "https://rivervalleytransit.com/",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-drke-ninetown~connecticut~us~flex"
+            },
+            {
+              "feed_onestop_id": "f-rivervalley~ct~us~rt"
+            }
+          ],
+          "tags": {
+            "us_ntd_id": "10140",
+            "wikidata_id": "Q5401887"
+          }
+        }
+      ]
     },
     {
       "id": "f-roadrunnertransit~co~us",

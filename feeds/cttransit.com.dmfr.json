@@ -13,7 +13,18 @@
       },
       "license": {
         "url": "https://www.cttransit.com/about/developers/terms-of-use"
-      }
+      },
+      "operators": [
+        {
+          "onestop_id": "o-drk-hartfordline",
+          "name": "Hartford Line",
+          "website": "https://hartfordline.com/",
+          "tags": {
+            "developer_site": "https://www.cttransit.com/about/developers",
+            "wikidata_id": "Q7008596;Q105960269"
+          }
+        }
+      ]
     },
     {
       "id": "f-cttransit~rt",
@@ -44,9 +55,9 @@
       ],
       "spec": "gtfs",
       "urls": {
-        "static_current": "https://www.cttransit.com/sites/default/files/2026-07/googlect_transit.zip",
+        "static_current": "https://www.cttransit.com/sites/default/files/gtfs/googlect_transit.zip",
         "static_historic": [
-          "https://www.cttransit.com/sites/default/files/gtfs/googlect_transit.zip"
+          "https://www.cttransit.com/sites/default/files/2026-07/googlect_transit.zip"
         ]
       },
       "license": {
@@ -74,9 +85,6 @@
       "short_name": "CTtransit",
       "website": "http://www.cttransit.com",
       "associated_feeds": [
-        {
-          "feed_onestop_id": "f-cttransit~hartford~line"
-        },
         {
           "feed_onestop_id": "f-cttransit~rt"
         },
@@ -112,7 +120,7 @@
       "tags": {
         "developer_site": "https://www.cttransit.com/about/developers",
         "twitter_general": "cttransit",
-        "us_ntd_id": "10048",
+        "us_ntd_id": "10048,10055,10056,10128,10045,10130,10102",
         "wikidata_id": "Q5161635"
       }
     }
