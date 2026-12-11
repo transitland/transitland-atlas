@@ -9307,6 +9307,106 @@
       ]
     },
     {
+      "id": "f-uk~ni~metro",
+      "name": "Northern Ireland Translink Metro and Glider",
+      "description": "Converted into GTFS by Interline, with shapes added",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://gtfs-source-feeds.transit.land/uk-ni-metro.zip"
+      },
+      "license": {
+        "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes",
+        "redistribution_allowed": "yes",
+        "commercial_use_allowed": "yes",
+        "share_alike_optional": "no",
+        "attribution_text": "Contains public sector information licensed under the Open Government Licence v3.0. Contains shapes derived from OpenStreetMap, (c) OpenStreetMap contributors, available under the Open Database License."
+      },
+      "authorization": {
+        "type": "query_param",
+        "param_name": "token"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-gcey-translink~glider",
+          "name": "Translink Glider",
+          "website": "https://www.translink.co.uk/",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "GDR"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q48770518"
+          }
+        },
+        {
+          "onestop_id": "o-gcey-translink~metro",
+          "name": "Translink Metro",
+          "website": "https://www.translink.co.uk/",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "MET"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q6824449"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-uk~ni~rail",
+      "name": "Northern Ireland Translink Railways and Enterprise",
+      "description": "Converted into GTFS by Interline, with shapes added",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://gtfs-source-feeds.transit.land/uk-ni-rail.zip"
+      },
+      "license": {
+        "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes",
+        "redistribution_allowed": "yes",
+        "commercial_use_allowed": "yes",
+        "share_alike_optional": "no",
+        "attribution_text": "Contains public sector information licensed under the Open Government Licence v3.0. Contains shapes derived from OpenStreetMap, (c) OpenStreetMap contributors, available under the Open Database License."
+      },
+      "authorization": {
+        "type": "query_param",
+        "param_name": "token"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-gc-enterprise",
+          "name": "Enterprise",
+          "website": "https://www.translink.co.uk/using-translink/cross-border-travel/enterprise-train-service",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "ENT"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q488724"
+          }
+        },
+        {
+          "onestop_id": "o-gc-ni~railways",
+          "name": "NI Railways",
+          "website": "https://www.translink.co.uk/",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "RailNI"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q1937120"
+          }
+        }
+      ]
+    },
+    {
       "id": "f-uk~rail",
       "supersedes_ids": [
         "f-gc-rail~delivery~group~planar~gtfs"
