@@ -1,0 +1,54 @@
+{
+  "$schema": "https://dmfr.transit.land/json-schema/dmfr.schema-v0.6.0.json",
+  "feeds": [
+    {
+      "id": "f-ijpp~si",
+      "name": "Slovenia integrated public passenger transport (IJPP)",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://dujpp.si/gtfs/dujpp-ijpp.zip"
+      },
+      "license": {
+        "spdx_identifier": "CC-BY-SA-4.0",
+        "url": "https://www.nap.si/en/datasets_details?id=6fc3966a-5e3f-cf10-1df3-70d3af14d03d",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes",
+        "redistribution_allowed": "yes",
+        "commercial_use_allowed": "yes",
+        "share_alike_optional": "no"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-u2-arriva~slovenija",
+          "name": "Arriva Slovenija",
+          "short_name": "Arriva",
+          "website": "https://arriva.si/",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "1123"
+            },
+            {
+              "feed_onestop_id": "f-jesenice~si"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-u2-nomago",
+          "name": "Nomago",
+          "website": "https://www.nomago.si/",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "1119"
+            },
+            {
+              "feed_onestop_id": "f-brezice~si"
+            },
+            {
+              "feed_onestop_id": "f-nova~gorica~si"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
