@@ -1,0 +1,30 @@
+{
+  "$schema": "https://transit.land",
+  "feeds": [
+    {
+      "id": "f-tej-solapur~smt",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://github.com/ShubhamMane45/solapur_smt_gtfs/raw/refs/heads/main/solapur_smt_gtfs.zip"
+      },
+      "license": {
+        "spdx_identifier": "CC-BY-4.0",
+        "url": "https://github.com/ShubhamMane45/solapur_smt_gtfs/blob/main/LICENSE.txt"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-tej-solapurmunicipaltransport",
+          "name": "Solapur Municipal Transport",
+          "short_name": "SMT",
+          "website": "https://solapurcorporation.gov.in",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-tej-solapur~smt"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "license_spdx_identifier": "CC0-1.0"
+}
