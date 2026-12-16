@@ -15,6 +15,11 @@
           "onestop_id": "o-djkj-starmetro",
           "name": "StarMetro",
           "website": "https://www.talgov.com/starmetro/starmetroHome",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-djkj-starmetro~rt"
+            }
+          ],
           "tags": {
             "twitter_general": "CityofTLH",
             "us_ntd_id": "40036",
@@ -22,6 +27,15 @@
           }
         }
       ]
+    },
+    {
+      "id": "f-djkj-starmetro~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "http://167.75.254.5/TMGTFSRealTimeWebService/Vehicle/VehiclePositions.pb",
+        "realtime_trip_updates": "http://167.75.254.5/TMGTFSRealTimeWebService/TripUpdate/TripUpdates.pb",
+        "realtime_alerts": "http://167.75.254.5/TMGTFSRealTimeWebService/Alert/Alerts.pb"
+      }
     }
   ]
 }
