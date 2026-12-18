@@ -94,6 +94,66 @@
       ]
     },
     {
+      "id": "f-jhm~md~us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.us.sparelabs.com/v1/fixedRoute/public/dc015728-a0d6-401a-b20d-e13e57516a1b/gtfs.zip",
+        "static_historic": [
+          "https://jhm.transloc.com/Secure/Admin/Reports/GTFSDownload.aspx"
+        ]
+      },
+      "operators": [
+        {
+          "onestop_id": "o-jhm~md~us",
+          "name": "Johns Hopkins University Campus Shuttle",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-jhm~md~us~rt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-jhm~md~us~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://api.us.sparelabs.com/v1/fixedRoute/public/dc015728-a0d6-401a-b20d-e13e57516a1b/gtfs-rt/vehicle-positions.pb",
+        "realtime_trip_updates": "https://api.us.sparelabs.com/v1/fixedRoute/public/dc015728-a0d6-401a-b20d-e13e57516a1b/gtfs-rt/trip-updates.pb",
+        "realtime_alerts": "https://api.us.sparelabs.com/v1/fixedRoute/public/dc015728-a0d6-401a-b20d-e13e57516a1b/gtfs-rt/service-alerts.pb"
+      }
+    },
+    {
+      "id": "f-university~of~maryland~baltimore",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.us2.sparelabs.com/v1/fixedRoute/public/a51fa5e9-f930-4e63-ba9d-e5594b7da1fc/gtfs.zip",
+        "static_historic": [
+          "https://umb.ridesystems.net/Secure/Admin/Reports/GTFSDownload.aspx"
+        ]
+      },
+      "operators": [
+        {
+          "onestop_id": "o-university~of~maryland~baltimore",
+          "name": "University of Maryland, Baltimore",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-university~of~maryland~baltimore~rt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-university~of~maryland~baltimore~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://api.us2.sparelabs.com/v1/fixedRoute/public/a51fa5e9-f930-4e63-ba9d-e5594b7da1fc/gtfs-rt/vehicle-positions.pb",
+        "realtime_trip_updates": "https://api.us2.sparelabs.com/v1/fixedRoute/public/a51fa5e9-f930-4e63-ba9d-e5594b7da1fc/gtfs-rt/trip-updates.pb",
+        "realtime_alerts": "https://api.us2.sparelabs.com/v1/fixedRoute/public/a51fa5e9-f930-4e63-ba9d-e5594b7da1fc/gtfs-rt/service-alerts.pb"
+      }
+    },
+    {
       "id": "f-thecityofcheyenne~wy~us",
       "spec": "gtfs",
       "urls": {
