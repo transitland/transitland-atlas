@@ -27,6 +27,90 @@
       ]
     },
     {
+      "id": "f-c21-hoodriver~or~us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.us.sparelabs.com/v1/fixedRoute/public/da948d1b-09f7-4e4b-a658-cb06b000ddac/gtfs.zip",
+        "static_historic": [
+          "https://oregon-gtfs.trilliumtransit.com/gtfs_data/hoodriver-or-us/hoodriver-or-us.zip"
+        ]
+      },
+      "tags": {
+        "gtfs_data_exchange": "columbia-area-transit"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-c21-columbiaareatransit",
+          "name": "Columbia Area Transit",
+          "short_name": "CAT",
+          "website": "https://www.ridecatbus.org/",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "1"
+            },
+            {
+              "feed_onestop_id": "f-c21-hoodriver~or~us~rt"
+            },
+            {
+              "feed_onestop_id": "f-hoodriver~or~us~flex"
+            }
+          ],
+          "tags": {
+            "twitter_general": "HRCATBUS",
+            "us_ntd_id": "00319",
+            "wikidata_id": "Q96375303"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-c21-hoodriver~or~us~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://api.us.sparelabs.com/v1/fixedRoute/public/da948d1b-09f7-4e4b-a658-cb06b000ddac/gtfs-rt/vehicle-positions.pb",
+        "realtime_trip_updates": "https://api.us.sparelabs.com/v1/fixedRoute/public/da948d1b-09f7-4e4b-a658-cb06b000ddac/gtfs-rt/trip-updates.pb",
+        "realtime_alerts": "https://api.us.sparelabs.com/v1/fixedRoute/public/da948d1b-09f7-4e4b-a658-cb06b000ddac/gtfs-rt/service-alerts.pb"
+      }
+    },
+    {
+      "id": "f-decatur~il~us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.us.sparelabs.com/v1/fixedRoute/public/513eeac6-e9a6-41b2-8ebe-ecc614b4f96e/gtfs.zip",
+        "static_historic": [
+          "https://gtfs.remix.com/dpts_decatur_il_us.zip"
+        ]
+      },
+      "operators": [
+        {
+          "onestop_id": "o-decatur~il~us",
+          "name": "Decatur Public Transit System",
+          "short_name": "DPTS",
+          "website": "https://decaturil.gov/249/Transit",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "1"
+            },
+            {
+              "feed_onestop_id": "f-decatur~il~us~rt"
+            }
+          ],
+          "tags": {
+            "us_ntd_id": "50061"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-decatur~il~us~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://api.us.sparelabs.com/v1/fixedRoute/public/513eeac6-e9a6-41b2-8ebe-ecc614b4f96e/gtfs-rt/vehicle-positions.pb",
+        "realtime_trip_updates": "https://api.us.sparelabs.com/v1/fixedRoute/public/513eeac6-e9a6-41b2-8ebe-ecc614b4f96e/gtfs-rt/trip-updates.pb",
+        "realtime_alerts": "https://api.us.sparelabs.com/v1/fixedRoute/public/513eeac6-e9a6-41b2-8ebe-ecc614b4f96e/gtfs-rt/service-alerts.pb"
+      }
+    },
+    {
       "id": "f-hctd~tx~us",
       "spec": "gtfs",
       "urls": {
