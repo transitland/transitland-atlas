@@ -896,6 +896,42 @@
           ]
         }
       ]
+    },
+    {
+      "id": "f-yupiao~china~railway",
+      "name": "China Railway passenger timetable (unofficial, yupiao.info)",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://github.com/scatwang/china-railway-gtfs/releases/latest/download/railmap-gtfs.zip"
+      },
+      "languages": [
+        "zh"
+      ],
+      "license": {
+        "spdx_identifier": "ODbL-1.0",
+        "url": "https://github.com/scatwang/china-railway-gtfs/blob/main/LICENSE",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes",
+        "redistribution_allowed": "yes",
+        "commercial_use_allowed": "yes",
+        "share_alike_optional": "no",
+        "attribution_text": "yupiao.info; contains © OpenStreetMap contributors data (ODbL)"
+      },
+      "tags": {
+        "notes": "Unofficial feed produced by yupiao.info from public 12306 timetable queries, with shapes routed on OpenStreetMap. Not affiliated with China State Railway Group. Rebuilt daily; covers today-2 to today+7 days (Beijing time). Docs: https://github.com/scatwang/china-railway-gtfs"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-china~state~railway~group",
+          "name": "China State Railway Group",
+          "website": "https://www.12306.cn",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "CR"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
