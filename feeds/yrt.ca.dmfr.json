@@ -5,10 +5,13 @@
       "id": "f-dpz-yorkregiontransit",
       "spec": "gtfs",
       "urls": {
-        "static_current": "https://www.yrt.ca/google/google_transit.zip"
+        "static_current": "https://tirs.yrt.ca/google/google_transit.zip",
+        "static_historic": [
+          "https://www.yrt.ca/google/google_transit.zip"
+        ]
       },
       "license": {
-        "url": "http://york.ca/opendata",
+        "url": "https://www.yrt.ca/about-yrt/open-data/#LicenceAgreement",
         "use_without_attribution": "yes",
         "create_derived_product": "yes"
       },
@@ -17,7 +20,7 @@
           "onestop_id": "o-dpz-yorkregiontransit",
           "name": "York Region Transit",
           "short_name": "YRT",
-          "website": "http://www.yrt.ca",
+          "website": "https://www.yrt.ca",
           "associated_feeds": [
             {
               "gtfs_agency_id": "YRT",
@@ -37,8 +40,9 @@
       "id": "f-yrt~rt",
       "spec": "gtfs-rt",
       "urls": {
-        "realtime_vehicle_positions": "http://rtu.york.ca/gtfsrealtime/VehiclePositions",
-        "realtime_trip_updates": "http://rtu.york.ca/gtfsrealtime/TripUpdates"
+        "realtime_vehicle_positions": "https://rtu.york.ca/gtfsrealtime/VehiclePositions",
+        "realtime_trip_updates": "https://rtu.york.ca/gtfsrealtime/TripUpdates",
+        "realtime_alerts": "https://storage.googleapis.com/transit-terminal-alerts-bucket-production/yrt.pb"
       }
     }
   ]
