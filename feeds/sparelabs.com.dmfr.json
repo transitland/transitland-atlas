@@ -64,36 +64,6 @@
       }
     },
     {
-      "id": "f-lubbock~tx~us",
-      "spec": "gtfs",
-      "urls": {
-        "static_current": "https://api.us.sparelabs.com/v1/fixedRoute/public/7d762b49-17a7-400a-b4bc-eeb204534a32/gtfs.zip",
-        "static_historic": [
-          "https://data.trilliumtransit.com/gtfs/lubbock-tx-us/lubbock-tx-us.zip"
-        ]
-      },
-      "operators": [
-        {
-          "onestop_id": "o-9tzw-citibus",
-          "name": "Citibus",
-          "website": "https://citibus.com/",
-          "associated_feeds": [
-            {
-              "feed_onestop_id": "f-lubbock~tx~us~rt"
-            },
-            {
-              "feed_onestop_id": "f-lubbock~tx~us~rt~alerts"
-            }
-          ],
-          "tags": {
-            "twitter_general": "citibuslubbock",
-            "us_ntd_id": "60010",
-            "wikidata_id": "Q5122457"
-          }
-        }
-      ]
-    },
-    {
       "id": "f-jhm~md~us",
       "spec": "gtfs",
       "urls": {
@@ -124,34 +94,34 @@
       }
     },
     {
-      "id": "f-university~of~maryland~baltimore",
+      "id": "f-lubbock~tx~us",
       "spec": "gtfs",
       "urls": {
-        "static_current": "https://api.us2.sparelabs.com/v1/fixedRoute/public/a51fa5e9-f930-4e63-ba9d-e5594b7da1fc/gtfs.zip",
+        "static_current": "https://api.us.sparelabs.com/v1/fixedRoute/public/7d762b49-17a7-400a-b4bc-eeb204534a32/gtfs.zip",
         "static_historic": [
-          "https://umb.ridesystems.net/Secure/Admin/Reports/GTFSDownload.aspx"
+          "https://data.trilliumtransit.com/gtfs/lubbock-tx-us/lubbock-tx-us.zip"
         ]
       },
       "operators": [
         {
-          "onestop_id": "o-university~of~maryland~baltimore",
-          "name": "University of Maryland, Baltimore",
+          "onestop_id": "o-9tzw-citibus",
+          "name": "Citibus",
+          "website": "https://citibus.com/",
           "associated_feeds": [
             {
-              "feed_onestop_id": "f-university~of~maryland~baltimore~rt"
+              "feed_onestop_id": "f-lubbock~tx~us~rt"
+            },
+            {
+              "feed_onestop_id": "f-lubbock~tx~us~rt~alerts"
             }
-          ]
+          ],
+          "tags": {
+            "twitter_general": "citibuslubbock",
+            "us_ntd_id": "60010",
+            "wikidata_id": "Q5122457"
+          }
         }
       ]
-    },
-    {
-      "id": "f-university~of~maryland~baltimore~rt",
-      "spec": "gtfs-rt",
-      "urls": {
-        "realtime_vehicle_positions": "https://api.us2.sparelabs.com/v1/fixedRoute/public/a51fa5e9-f930-4e63-ba9d-e5594b7da1fc/gtfs-rt/vehicle-positions.pb",
-        "realtime_trip_updates": "https://api.us2.sparelabs.com/v1/fixedRoute/public/a51fa5e9-f930-4e63-ba9d-e5594b7da1fc/gtfs-rt/trip-updates.pb",
-        "realtime_alerts": "https://api.us2.sparelabs.com/v1/fixedRoute/public/a51fa5e9-f930-4e63-ba9d-e5594b7da1fc/gtfs-rt/service-alerts.pb"
-      }
     },
     {
       "id": "f-thecityofcheyenne~wy~us",
@@ -185,6 +155,36 @@
         "realtime_vehicle_positions": "https://api.sparelabs.com/v1/fixedRoute/public/e599d785-76b9-46df-bb67-e9e99a8d47a7/gtfs-rt/vehicle-positions.pb",
         "realtime_trip_updates": "https://api.sparelabs.com/v1/fixedRoute/public/e599d785-76b9-46df-bb67-e9e99a8d47a7/gtfs-rt/trip-updates.pb",
         "realtime_alerts": "https://api.sparelabs.com/v1/fixedRoute/public/e599d785-76b9-46df-bb67-e9e99a8d47a7/gtfs-rt/service-alerts.pb"
+      }
+    },
+    {
+      "id": "f-university~of~maryland~baltimore",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://api.us2.sparelabs.com/v1/fixedRoute/public/a51fa5e9-f930-4e63-ba9d-e5594b7da1fc/gtfs.zip",
+        "static_historic": [
+          "https://umb.ridesystems.net/Secure/Admin/Reports/GTFSDownload.aspx"
+        ]
+      },
+      "operators": [
+        {
+          "onestop_id": "o-university~of~maryland~baltimore",
+          "name": "University of Maryland, Baltimore",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-university~of~maryland~baltimore~rt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-university~of~maryland~baltimore~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://api.us2.sparelabs.com/v1/fixedRoute/public/a51fa5e9-f930-4e63-ba9d-e5594b7da1fc/gtfs-rt/vehicle-positions.pb",
+        "realtime_trip_updates": "https://api.us2.sparelabs.com/v1/fixedRoute/public/a51fa5e9-f930-4e63-ba9d-e5594b7da1fc/gtfs-rt/trip-updates.pb",
+        "realtime_alerts": "https://api.us2.sparelabs.com/v1/fixedRoute/public/a51fa5e9-f930-4e63-ba9d-e5594b7da1fc/gtfs-rt/service-alerts.pb"
       }
     }
   ]
