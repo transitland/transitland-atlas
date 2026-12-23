@@ -34,6 +34,49 @@
       ]
     },
     {
+      "id": "f-drt3-909983",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://feed.actionfigure.ai/massport-ma.zip",
+        "static_historic": [
+          "https://data.trilliumtransit.com/gtfs/massport-ma-us/massport-ma-us.zip",
+          "https://www.massport.com/media/ptydscvm/massport_gtfs-1013-4.zip"
+        ]
+      },
+      "operators": [
+        {
+          "onestop_id": "o-drt3-loganexpress",
+          "name": "Logan Express",
+          "website": "https://www.massport.com/logan-airport/getting-to-logan/logan-express",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "2274"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q71737904"
+          }
+        },
+        {
+          "onestop_id": "o-drt3pb-massport",
+          "supersedes_ids": [
+            "o-drt3p-massport"
+          ],
+          "name": "Massport",
+          "website": "https://www.massport.com/logan-airport/getting-to-logan/on-airport-shuttle",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "2272"
+            }
+          ],
+          "tags": {
+            "twitter_general": "Massport",
+            "wikidata_id": "Q2777980"
+          }
+        }
+      ]
+    },
+    {
       "id": "f-shuttleum~md~us",
       "spec": "gtfs",
       "urls": {
