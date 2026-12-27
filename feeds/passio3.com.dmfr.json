@@ -2004,6 +2004,41 @@
       }
     },
     {
+      "id": "f-lexpress~lexington~ma",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://passio3.com/lexpress/passioTransit/gtfs/google_transit.zip",
+        "static_historic": [
+          "http://rtaalerts.com/gtfs/lexpress/google_transit.zip",
+          "https://www.lexingtonma.gov/documentcenter/view/7027"
+        ]
+      },
+      "operators": [
+        {
+          "onestop_id": "o-lexpress~lexington~ma",
+          "name": "Lexpress",
+          "website": "https://www.lexingtonma.gov/365/Lexpress",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-lexpress~lexington~ma~rt"
+            }
+          ],
+          "tags": {
+            "us_ntd_id": "10181"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-lexpress~lexington~ma~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://passio3.com/lexpress/passioTransit/gtfs/realtime/vehiclePositions",
+        "realtime_trip_updates": "https://passio3.com/lexpress/passioTransit/gtfs/realtime/tripUpdates",
+        "realtime_alerts": "https://passio3.com/lexpress/passioTransit/gtfs/realtime/serviceAlerts"
+      }
+    },
+    {
       "id": "f-macog",
       "spec": "gtfs",
       "urls": {
@@ -2368,6 +2403,42 @@
       },
       "tags": {
         "calitp_dataset_id": "recNqhffRLThgd99j,recsuH6zDESiMSWAG,reccoOym8zoSja1OV"
+      }
+    },
+    {
+      "id": "f-santa~fe~trails",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://passio3.com/santafenm/passioTransit/gtfs/google_transit.zip",
+        "static_historic": [
+          "https://santafenm.gov/media/files/public_works/gtfs.zip",
+          "http://mjcaction.com/MJC_GTFS_Public/santafetrails_google_transit.zip"
+        ]
+      },
+      "operators": [
+        {
+          "onestop_id": "o-9wkd-santafetrails",
+          "name": "Santa Fe Trails",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-santa~fe~trails~rt"
+            }
+          ],
+          "tags": {
+            "twitter_general": "santafegov",
+            "us_ntd_id": "60077",
+            "wikidata_id": "Q7419573"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-santa~fe~trails~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://passio3.com/santafenm/passioTransit/gtfs/realtime/vehiclePositions",
+        "realtime_trip_updates": "https://passio3.com/santafenm/passioTransit/gtfs/realtime/tripUpdates",
+        "realtime_alerts": "https://passio3.com/santafenm/passioTransit/gtfs/realtime/serviceAlerts"
       }
     },
     {
