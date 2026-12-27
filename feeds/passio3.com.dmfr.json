@@ -1729,6 +1729,38 @@
       }
     },
     {
+      "id": "f-harriscountytransit~tx~us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://passio3.com/harrisco/passioTransit/gtfs/google_transit.zip"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-harriscountytransit~tx~us",
+          "name": "Harris County Transit",
+          "website": "https://transit.harriscountytx.gov/",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-harriscountytransit~tx~us~rt"
+            }
+          ],
+          "tags": {
+            "us_ntd_id": "60108",
+            "wikidata_id": "Q5550228"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-harriscountytransit~tx~us~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://passio3.com/harrisco/passioTransit/gtfs/realtime/vehiclePositions",
+        "realtime_trip_updates": "https://passio3.com/harrisco/passioTransit/gtfs/realtime/tripUpdates",
+        "realtime_alerts": "https://passio3.com/harrisco/passioTransit/gtfs/realtime/serviceAlerts"
+      }
+    },
+    {
       "id": "f-hartransit~ct~us",
       "spec": "gtfs",
       "urls": {
@@ -2648,6 +2680,37 @@
         "realtime_vehicle_positions": "https://passio3.com/towson/passioTransit/gtfs/realtime/vehiclePositions",
         "realtime_trip_updates": "https://passio3.com/towson/passioTransit/gtfs/realtime/tripUpdates",
         "realtime_alerts": "https://passio3.com/towson/passioTransit/gtfs/realtime/serviceAlerts"
+      }
+    },
+    {
+      "id": "f-tririver~wv~us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://passio3.com/tririver/passioTransit/gtfs/google_transit.zip"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-tririver~wv~us",
+          "name": "Tri River Transit",
+          "website": "https://tririver.org/",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-tririver~wv~us~rt"
+            }
+          ],
+          "tags": {
+            "us_ntd_id": "30183"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-tririver~wv~us~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://passio3.com/tririver/passioTransit/gtfs/realtime/vehiclePositions",
+        "realtime_trip_updates": "https://passio3.com/tririver/passioTransit/gtfs/realtime/tripUpdates",
+        "realtime_alerts": "https://passio3.com/tririver/passioTransit/gtfs/realtime/serviceAlerts"
       }
     },
     {
