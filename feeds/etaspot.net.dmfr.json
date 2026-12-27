@@ -336,6 +336,41 @@
       ]
     },
     {
+      "id": "f-high~valley~transit~district",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://s3.amazonaws.com/etatransit.gtfs/highvalleytransit.etaspot.net/gtfs.zip",
+        "static_historic": [
+          "https://gtfs.remix.com/highvalleytransit_parkcity_ut_us.zip"
+        ]
+      },
+      "operators": [
+        {
+          "onestop_id": "o-high~valley~transit~district",
+          "name": "High Valley Transit",
+          "website": "https://www.hvtutah.gov/",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-high~valley~transit~district~rt"
+            }
+          ],
+          "tags": {
+            "us_ntd_id": "88239",
+            "wikidata_id": "Q123739300"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-high~valley~transit~district~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://s3.amazonaws.com/etatransit.gtfs/highvalleytransit.etaspot.net/position_updates.pb",
+        "realtime_trip_updates": "https://s3.amazonaws.com/etatransit.gtfs/highvalleytransit.etaspot.net/trip_updates.pb",
+        "realtime_alerts": "https://s3.amazonaws.com/etatransit.gtfs/highvalleytransit.etaspot.net/alerts.pb"
+      }
+    },
+    {
       "id": "f-manteca~transit",
       "spec": "gtfs",
       "urls": {
