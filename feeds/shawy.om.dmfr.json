@@ -1,0 +1,28 @@
+{
+  "$schema": "https://dmfr.transit.land/json-schema/dmfr.schema-v0.6.0.json",
+  "feeds": [
+    {
+      "id": "f-shawy",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://server.shawy.om/api/v1/gtfs/feed.zip"
+      },
+      "languages": [
+        "ar",
+        "en"
+      ],
+      "operators": [
+        {
+          "onestop_id": "o-eternity~road~transport",
+          "name": "Eternity Road Transport",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "eternity-road-transport",
+              "feed_onestop_id": "f-shawy"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
