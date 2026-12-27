@@ -1,0 +1,31 @@
+{
+  "$schema": "https://dmfr.transit.land/json-schema/dmfr.schema-v0.6.0.json",
+  "feeds": [
+    {
+      "id": "f-silverbowcounty~mt~us",
+      "supersedes_ids": [
+        "f-c2pvx-butte~mt~us"
+      ],
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://feeds.gtfsx.com/butte-silver-bow/gtfs.zip",
+        "static_historic": [
+          "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/11487/butte_mt_gtfs.zip"
+        ]
+      },
+      "operators": [
+        {
+          "onestop_id": "o-silverbowcounty~mt~us",
+          "supersedes_ids": [
+            "o-c2pvx-butte~silverbow"
+          ],
+          "name": "Butte-Silver Bow Transit",
+          "website": "https://buttebus.org/",
+          "tags": {
+            "us_ntd_id": "80174"
+          }
+        }
+      ]
+    }
+  ]
+}
