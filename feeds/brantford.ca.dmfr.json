@@ -1,0 +1,36 @@
+{
+  "$schema": "https://dmfr.transit.land/json-schema/dmfr.schema-v0.6.0.json",
+  "feeds": [
+    {
+      "id": "f-brantford~on~ca",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://bt.mapstrat.com/current/google_transit.zip"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-brantford~on~ca",
+          "name": "Brantford Transit",
+          "website": "https://www.brantford.ca/en/transportation/brantford-transit.aspx",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-brantford~on~ca~rt"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q4957643"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-brantford~on~ca~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://bt.mapstrat.com/current/gtfrealtime_VehiclePositions.bin",
+        "realtime_trip_updates": "https://bt.mapstrat.com/current/gtfrealtime_TripUpdates.bin",
+        "realtime_alerts": "https://bt.mapstrat.com/current/gtfrealtime_ServiceAlerts.bin"
+      }
+    }
+  ]
+}

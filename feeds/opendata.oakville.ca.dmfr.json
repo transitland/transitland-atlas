@@ -15,6 +15,9 @@
           "associated_feeds": [
             {
               "gtfs_agency_id": "1"
+            },
+            {
+              "feed_onestop_id": "f-dpxr-oakvilletransit~rt"
             }
           ],
           "tags": {
@@ -22,6 +25,15 @@
           }
         }
       ]
+    },
+    {
+      "id": "f-dpxr-oakvilletransit~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://busfinder.oakvilletransit.ca/gtfsrt/vehicles",
+        "realtime_trip_updates": "https://busfinder.oakvilletransit.ca/gtfsrt/trips",
+        "realtime_alerts": "https://busfinder.oakvilletransit.ca/gtfsrt/alerts"
+      }
     }
   ]
 }

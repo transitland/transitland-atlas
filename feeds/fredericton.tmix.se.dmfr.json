@@ -14,9 +14,23 @@
         {
           "onestop_id": "o-frederictontransit",
           "name": "Fredericton Transit",
-          "website": "https://www.fredericton.ca/resident-services/fredericton-transit"
+          "website": "https://www.fredericton.ca/resident-services/fredericton-transit",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-frederictontransit~rt"
+            }
+          ]
         }
       ]
+    },
+    {
+      "id": "f-frederictontransit~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://fredericton.tmix.se/gtfs-realtime-fredericton/vehiclepositions.pb",
+        "realtime_trip_updates": "https://fredericton.tmix.se/gtfs-realtime-fredericton/tripupdates.pb",
+        "realtime_alerts": "https://fredericton.tmix.se/gtfs-realtime-fredericton/alerts.pb"
+      }
     }
   ]
 }

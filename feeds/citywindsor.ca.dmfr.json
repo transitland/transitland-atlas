@@ -24,6 +24,9 @@
           "associated_feeds": [
             {
               "gtfs_agency_id": "Transit Windsor"
+            },
+            {
+              "feed_onestop_id": "f-dpsb-transitwindsor~rt"
             }
           ],
           "tags": {
@@ -31,6 +34,15 @@
           }
         }
       ]
+    },
+    {
+      "id": "f-dpsb-transitwindsor~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://windsor.mapstrat.com/current/gtfrealtime_VehiclePositions.bin",
+        "realtime_trip_updates": "https://windsor.mapstrat.com/current/gtfrealtime_TripUpdates.bin",
+        "realtime_alerts": "https://windsor.mapstrat.com/current/gtfrealtime_ServiceAlerts.bin"
+      }
     }
   ]
 }
