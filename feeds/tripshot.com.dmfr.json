@@ -226,6 +226,45 @@
       }
     },
     {
+      "id": "f-dpc4-oshkosh~wi~us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://oshkoshgotransit.tripshot.com/v1/gtfs.zip",
+        "static_historic": [
+          "https://data.trilliumtransit.com/gtfs/oshkosh-wi-us/oshkosh-wi-us.zip"
+        ]
+      },
+      "tags": {
+        "gtfs_data_exchange": "go-transit-city-of-oshkosh"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-dpc4-gotransitcityofoshkosh",
+          "name": "GO Transit",
+          "website": "https://www.ci.oshkosh.wi.us/transit/",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-dpc4-oshkosh~wi~us~rt"
+            }
+          ],
+          "tags": {
+            "twitter_general": "Oshkosh_Transit",
+            "us_ntd_id": "50009",
+            "wikidata_id": "Q5514128"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-dpc4-oshkosh~wi~us~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://oshkoshgotransit.tripshot.com/v1/gtfs/realtime/vehiclePosition",
+        "realtime_trip_updates": "https://oshkoshgotransit.tripshot.com/v1/gtfs/realtime/tripUpdate",
+        "realtime_alerts": "https://oshkoshgotransit.tripshot.com/v1/gtfs/realtime/serviceAlert"
+      }
+    },
+    {
       "id": "f-lawrence~berkeley~national~lab",
       "spec": "gtfs",
       "urls": {
