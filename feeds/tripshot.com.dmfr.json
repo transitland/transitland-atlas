@@ -269,6 +269,28 @@
       "spec": "gtfs",
       "urls": {
         "static_current": "https://lbnl.tripshot.com/v1/gtfs.zip"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-lawrence~berkeley~national~lab",
+          "name": "Lawrence Berkeley National Laboratory",
+          "short_name": "Berkeley Lab",
+          "website": "https://buses.lbl.gov",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-lawrence~berkeley~national~lab~rt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-lawrence~berkeley~national~lab~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://lbnl.tripshot.com/v1/gtfs/realtime/vehiclePosition",
+        "realtime_trip_updates": "https://lbnl.tripshot.com/v1/gtfs/realtime/tripUpdate",
+        "realtime_alerts": "https://lbnl.tripshot.com/v1/gtfs/realtime/serviceAlert"
       }
     },
     {
@@ -315,6 +337,34 @@
         "realtime_vehicle_positions": "https://montclair.tripshot.com/v1/gtfs/realtime/vehiclePosition",
         "realtime_trip_updates": "https://montclair.tripshot.com/v1/gtfs/realtime/tripUpdate",
         "realtime_alerts": "https://montclair.tripshot.com/v1/gtfs/realtime/serviceAlert"
+      }
+    },
+    {
+      "id": "f-northwestern~university~il~us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://northwestern.tripshot.com/v1/gtfs.zip"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-northwestern~university~il~us",
+          "name": "Northwestern University",
+          "website": "https://www.northwestern.edu/transportation-parking/shuttles/",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-northwestern~university~il~us~rt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-northwestern~university~il~us~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://northwestern.tripshot.com/v1/gtfs/realtime/vehiclePosition",
+        "realtime_trip_updates": "https://northwestern.tripshot.com/v1/gtfs/realtime/tripUpdate",
+        "realtime_alerts": "https://northwestern.tripshot.com/v1/gtfs/realtime/serviceAlert"
       }
     },
     {
