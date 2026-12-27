@@ -1,0 +1,371 @@
+{
+  "$schema": "https://dmfr.transit.land/json-schema/dmfr.schema-v0.6.0.json",
+  "feeds": [
+    {
+      "id": "f-czptt~cz",
+      "name": "Czech national railway timetables (CZPTT)",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://motis.obehy.cz/get-feeds/cz-czptt-gtfs.zip",
+        "static_historic": [
+          "https://data.jr.ggu.cz/results/latest/CZPTT_GTFS.zip"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "CC0-1.0",
+        "url": "https://motis.obehy.cz/get-feeds/"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-arrivavlaky~cz",
+          "name": "ARRIVA vlaky s.r.o.",
+          "short_name": "ARRIVA vlaky",
+          "website": "https://www.arriva.cz",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "czptt:agency:3189"
+            },
+            {
+              "feed_onestop_id": "f-czptt~cz~rt"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-ceskedrahy~cz",
+          "name": "České dráhy, a.s.",
+          "short_name": "ČD",
+          "website": "https://www.cd.cz",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "czptt:agency:1154"
+            },
+            {
+              "feed_onestop_id": "f-czptt~cz~rt"
+            },
+            {
+              "gtfs_agency_id": "7880",
+              "feed_onestop_id": "f-delfi~de"
+            },
+            {
+              "gtfs_agency_id": "54",
+              "feed_onestop_id": "f-oebb~at"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q304944"
+          }
+        },
+        {
+          "onestop_id": "o-leoexpress~cz",
+          "name": "Leo Express s.r.o.",
+          "short_name": "Leo Express",
+          "website": "https://www.leoexpress.com",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "czptt:agency:3616",
+              "feed_onestop_id": "f-czptt~cz"
+            },
+            {
+              "feed_onestop_id": "f-czptt~cz~rt"
+            },
+            {
+              "gtfs_agency_id": "LEO",
+              "feed_onestop_id": "f-polish~trains"
+            }
+          ]
+        },
+        {
+          "onestop_id": "o-regiojet~cz",
+          "name": "RegioJet a.s.",
+          "short_name": "RegioJet",
+          "website": "https://regiojet.cz",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "czptt:agency:3246",
+              "feed_onestop_id": "f-czptt~cz"
+            },
+            {
+              "feed_onestop_id": "f-czptt~cz~rt"
+            },
+            {
+              "gtfs_agency_id": "RJ",
+              "feed_onestop_id": "f-polish~trains"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-czptt~cz~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://motis.obehy.cz/get-feeds/cz-czptt-gtfs-rt.pb",
+        "realtime_trip_updates": "https://motis.obehy.cz/get-feeds/cz-czptt-gtfs-rt.pb"
+      },
+      "license": {
+        "spdx_identifier": "CC0-1.0",
+        "url": "https://motis.obehy.cz/get-feeds/"
+      }
+    },
+    {
+      "id": "f-jdf~cz",
+      "supersedes_ids": [
+        "f-u348-dpmlj"
+      ],
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://motis.obehy.cz/get-feeds/cz-jdf-filtered-gtfs.zip",
+        "static_historic": [
+          "https://www.dpmlj.cz/gtfs.zip"
+        ]
+      },
+      "license": {
+        "spdx_identifier": "CC-BY-4.0",
+        "url": "https://motis.obehy.cz/get-feeds/",
+        "use_without_attribution": "no",
+        "attribution_text": "© Oběhy, DELFI"
+      }
+    },
+    {
+      "id": "f-jdf~cz~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://motis.obehy.cz/get-feeds/cz-jdf-gtfs-rt.pb",
+        "realtime_trip_updates": "https://motis.obehy.cz/get-feeds/cz-jdf-gtfs-rt.pb",
+        "realtime_alerts": "https://motis.obehy.cz/get-feeds/cz-jdf-gtfs-rt.pb"
+      },
+      "license": {
+        "spdx_identifier": "CC0-1.0",
+        "url": "https://motis.obehy.cz/get-feeds/"
+      }
+    }
+  ],
+  "operators": [
+    {
+      "onestop_id": "o-dpchj~cz",
+      "name": "Dopravní podnik měst Chomutova a Jirkova a.s.",
+      "short_name": "DPCHJ",
+      "website": "https://www.dpchj.cz",
+      "associated_feeds": [
+        {
+          "gtfs_agency_id": "jdf:agency:64053466:1",
+          "feed_onestop_id": "f-jdf~cz"
+        },
+        {
+          "feed_onestop_id": "f-jdf~cz~rt"
+        }
+      ]
+    },
+    {
+      "onestop_id": "o-dpkv~cz",
+      "name": "Dopravní podnik Karlovy Vary, a.s.",
+      "short_name": "DPKV",
+      "website": "https://www.dpkv.cz",
+      "associated_feeds": [
+        {
+          "gtfs_agency_id": "jdf:agency:48364282:1",
+          "feed_onestop_id": "f-jdf~cz"
+        },
+        {
+          "gtfs_agency_id": "jdf:agency:48364282:2",
+          "feed_onestop_id": "f-jdf~cz"
+        },
+        {
+          "gtfs_agency_id": "jdf:agency:48364282:3",
+          "feed_onestop_id": "f-jdf~cz"
+        },
+        {
+          "gtfs_agency_id": "jdf:agency:48364282:4",
+          "feed_onestop_id": "f-jdf~cz"
+        },
+        {
+          "gtfs_agency_id": "jdf:agency:48364282:5",
+          "feed_onestop_id": "f-jdf~cz"
+        },
+        {
+          "feed_onestop_id": "f-jdf~cz~rt"
+        }
+      ],
+      "tags": {
+        "wikidata_id": "Q36878592"
+      }
+    },
+    {
+      "onestop_id": "o-dpmcb~cz",
+      "name": "Dopravní podnik města České Budějovice, a.s.",
+      "short_name": "DPMČB",
+      "website": "https://www.dpmcb.cz",
+      "associated_feeds": [
+        {
+          "gtfs_agency_id": "jdf:agency:25166115:1",
+          "feed_onestop_id": "f-jdf~cz"
+        },
+        {
+          "feed_onestop_id": "f-jdf~cz~rt"
+        }
+      ],
+      "tags": {
+        "wikidata_id": "Q15123983"
+      }
+    },
+    {
+      "onestop_id": "o-dpmd~cz",
+      "name": "Dopravní podnik města Děčína, a.s.",
+      "short_name": "DPMD",
+      "website": "http://www.dpmdas.cz",
+      "associated_feeds": [
+        {
+          "gtfs_agency_id": "jdf:agency:62240935:1",
+          "feed_onestop_id": "f-jdf~cz"
+        },
+        {
+          "feed_onestop_id": "f-jdf~cz~rt"
+        }
+      ],
+      "tags": {
+        "wikidata_id": "Q138879382"
+      }
+    },
+    {
+      "onestop_id": "o-dpmhk~cz",
+      "name": "Dopravní podnik města Hradce Králové, a.s.",
+      "short_name": "DPMHK",
+      "website": "https://www.dpmhk.cz",
+      "associated_feeds": [
+        {
+          "gtfs_agency_id": "jdf:agency:25267213:1",
+          "feed_onestop_id": "f-jdf~cz"
+        },
+        {
+          "feed_onestop_id": "f-jdf~cz~rt"
+        }
+      ],
+      "tags": {
+        "wikidata_id": "Q58557872"
+      }
+    },
+    {
+      "onestop_id": "o-dpmj~cz",
+      "name": "Dopravní podnik města Jihlavy, a.s.",
+      "short_name": "DPMJ",
+      "website": "https://www.dpmj.cz",
+      "associated_feeds": [
+        {
+          "gtfs_agency_id": "jdf:agency:25512897:1",
+          "feed_onestop_id": "f-jdf~cz"
+        },
+        {
+          "feed_onestop_id": "f-jdf~cz~rt"
+        }
+      ],
+      "tags": {
+        "wikidata_id": "Q18523923"
+      }
+    },
+    {
+      "onestop_id": "o-dpmml~cz",
+      "name": "Dopravní podnik měst Mostu a Litvínova, a.s.",
+      "short_name": "DPmML",
+      "website": "https://www.dpmost.cz",
+      "associated_feeds": [
+        {
+          "gtfs_agency_id": "jdf:agency:62242504:1",
+          "feed_onestop_id": "f-jdf~cz"
+        },
+        {
+          "feed_onestop_id": "f-jdf~cz~rt"
+        }
+      ],
+      "tags": {
+        "wikidata_id": "Q11822093"
+      }
+    },
+    {
+      "onestop_id": "o-dpmp~cz",
+      "name": "Dopravní podnik města Pardubic a.s.",
+      "short_name": "DPMP",
+      "website": "https://www.dpmp.cz",
+      "associated_feeds": [
+        {
+          "gtfs_agency_id": "jdf:agency:63217066:1",
+          "feed_onestop_id": "f-jdf~cz"
+        },
+        {
+          "feed_onestop_id": "f-jdf~cz~rt"
+        }
+      ],
+      "tags": {
+        "wikidata_id": "Q11822119"
+      }
+    },
+    {
+      "onestop_id": "o-dpmul~cz",
+      "name": "Dopravní podnik města Ústí nad Labem a.s.",
+      "short_name": "DPMÚL",
+      "website": "https://www.dpmul.cz",
+      "associated_feeds": [
+        {
+          "gtfs_agency_id": "jdf:agency:25013891:1",
+          "feed_onestop_id": "f-jdf~cz"
+        },
+        {
+          "feed_onestop_id": "f-jdf~cz~rt"
+        }
+      ],
+      "tags": {
+        "wikidata_id": "Q11822130"
+      }
+    },
+    {
+      "onestop_id": "o-dpo~ostrava~cz",
+      "name": "Dopravní podnik Ostrava a.s.",
+      "short_name": "DPO",
+      "website": "https://www.dpo.cz",
+      "associated_feeds": [
+        {
+          "gtfs_agency_id": "jdf:agency:61974757:1",
+          "feed_onestop_id": "f-jdf~cz"
+        },
+        {
+          "feed_onestop_id": "f-jdf~cz~rt"
+        }
+      ]
+    },
+    {
+      "onestop_id": "o-mdpo~opava~cz",
+      "name": "Městský dopravní podnik Opava, a.s.",
+      "short_name": "MDPO",
+      "website": "https://www.mdpo.cz",
+      "associated_feeds": [
+        {
+          "gtfs_agency_id": "jdf:agency:64610250:1",
+          "feed_onestop_id": "f-jdf~cz"
+        },
+        {
+          "feed_onestop_id": "f-jdf~cz~rt"
+        }
+      ],
+      "tags": {
+        "wikidata_id": "Q12039422"
+      }
+    },
+    {
+      "onestop_id": "o-u348-dpmlj",
+      "name": "Dopravní podnik měst Liberce a Jablonce nad Nisou, a.s.",
+      "short_name": "DPMLJ",
+      "website": "https://dpmlj.cz",
+      "associated_feeds": [
+        {
+          "gtfs_agency_id": "jdf:agency:47311975:1",
+          "feed_onestop_id": "f-jdf~cz"
+        },
+        {
+          "feed_onestop_id": "f-jdf~cz~rt"
+        }
+      ],
+      "tags": {
+        "wikidata_id": "Q1243534"
+      }
+    }
+  ]
+}

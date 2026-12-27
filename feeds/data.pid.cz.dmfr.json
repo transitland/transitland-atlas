@@ -40,11 +40,31 @@
           "name": "Pražská integrovaná doprava",
           "short_name": "PID",
           "website": "https://pid.cz",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-u2f-pražskáintegrovanádoprava~rt"
+            }
+          ],
           "tags": {
             "wikidata_id": "Q2108171"
           }
         }
       ]
+    },
+    {
+      "id": "f-u2f-pražskáintegrovanádoprava~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://api.golemio.cz/v2/vehiclepositions/gtfsrt/vehicle_positions.pb",
+        "realtime_trip_updates": "https://api.golemio.cz/v2/vehiclepositions/gtfsrt/trip_updates.pb",
+        "realtime_alerts": "https://api.golemio.cz/v2/vehiclepositions/gtfsrt/alerts.pb"
+      },
+      "license": {
+        "spdx_identifier": "CC-BY-4.0",
+        "url": "https://pid.cz/o-systemu/opendata",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes"
+      }
     }
   ]
 }
