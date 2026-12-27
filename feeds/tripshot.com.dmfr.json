@@ -66,6 +66,7 @@
           "name": "Porterville Transit",
           "website": "https://www.ci.porterville.ca.us/departments/porterville_transit/",
           "tags": {
+            "calitp_organization_id": "recw9p34RqEOleTLg",
             "twitter_general": "ridept",
             "us_ntd_id": "90198",
             "wikidata_id": "Q110682480"
@@ -131,6 +132,9 @@
           "https://data.trilliumtransit.com/gtfs/calabasas-ca-us/calabasas-ca-us.zip"
         ]
       },
+      "tags": {
+        "calitp_dataset_id": "rechGz7UXff7rrhkw"
+      },
       "operators": [
         {
           "onestop_id": "o-9q5d5-calabasastransitsystem",
@@ -142,6 +146,7 @@
             }
           ],
           "tags": {
+            "calitp_organization_id": "rec4bA4PXbqfUKosh",
             "us_ntd_id": "90257"
           }
         }
@@ -263,6 +268,44 @@
         "realtime_trip_updates": "https://oshkoshgotransit.tripshot.com/v1/gtfs/realtime/tripUpdate",
         "realtime_alerts": "https://oshkoshgotransit.tripshot.com/v1/gtfs/realtime/serviceAlert"
       }
+    },
+    {
+      "id": "f-lagunabeachtransit",
+      "supersedes_ids": [
+        "f-9muq-lagunabeach~ca~us"
+      ],
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://lagunabeach.tripshot.com/v1/gtfs.zip",
+        "static_historic": [
+          "https://lagunabeachtransit.transloc.com/Secure/Admin/Reports/GTFSDownload.aspx",
+          "https://data.trilliumtransit.com/gtfs/lagunabeach-ca-us/lagunabeach-ca-us.zip"
+        ]
+      },
+      "tags": {
+        "calitp_dataset_id": "rec2qeElyKzGNShrd",
+        "gtfs_data_exchange": "laguna-beach-transit"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-lagunabeachtransit",
+          "supersedes_ids": [
+            "o-9muq-lagunabeachtransit"
+          ],
+          "name": "Laguna Beach Transit",
+          "website": "https://www.visitlagunabeach.com/plan/transportation/trolley/",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-laguna~beach~transit~local~flex"
+            }
+          ],
+          "tags": {
+            "calitp_organization_id": "rec6Z3DnERm3OwFzw",
+            "twitter_general": "lagunabeachgov",
+            "us_ntd_id": "90119"
+          }
+        }
+      ]
     },
     {
       "id": "f-lawrence~berkeley~national~lab",

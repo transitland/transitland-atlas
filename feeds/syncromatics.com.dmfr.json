@@ -682,6 +682,60 @@
       }
     },
     {
+      "id": "f-tahoe~ca~rt",
+      "supersedes_ids": [
+        "f-tahoe~ca~rt~alerts"
+      ],
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://tahoe.syncromatics.com/gtfs-rt/vehiclepositions",
+        "realtime_trip_updates": "https://tahoe.syncromatics.com/gtfs-rt/tripupdates",
+        "realtime_alerts": "https://tahoe.syncromatics.com/gtfs-rt/alerts"
+      },
+      "license": {
+        "url": "https://gtfs-directory.syncromatics.com/"
+      },
+      "tags": {
+        "calitp_dataset_id": "rec01DxtM6QL096SZ,rectuj5XwitkVAKNi,recvY8mnSjAe4HgMT"
+      }
+    },
+    {
+      "id": "f-tahoe~ca~us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://tahoe.syncromatics.com/gtfs",
+        "static_historic": [
+          "https://data.trilliumtransit.com/gtfs/tahoe-ca-us/tahoe-ca-us.zip"
+        ]
+      },
+      "license": {
+        "url": "https://gtfs-directory.syncromatics.com/"
+      },
+      "tags": {
+        "calitp_dataset_id": "recAFSynoBmVNer8r"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-9qft-tahoetransportationdistrict",
+          "name": "Tahoe Transportation District",
+          "website": "https://www.tahoetransportation.org/",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "933"
+            },
+            {
+              "feed_onestop_id": "f-tahoe~ca~rt"
+            }
+          ],
+          "tags": {
+            "calitp_organization_id": "rec3u4aMplqObcoTR",
+            "us_ntd_id": "91092",
+            "wikidata_id": "Q7568609"
+          }
+        }
+      ]
+    },
+    {
       "id": "f-tutigerride~md",
       "spec": "gtfs",
       "urls": {

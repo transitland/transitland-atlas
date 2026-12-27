@@ -72,6 +72,75 @@
       ]
     },
     {
+      "id": "f-9qb-laketransit~ca~us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://gtfs.remix.com/lake_transit_authority_ca.zip",
+        "static_historic": [
+          "https://data.trilliumtransit.com/gtfs/laketransit-ca-us/laketransit-ca-us.zip"
+        ]
+      },
+      "tags": {
+        "calitp_dataset_id": "rec7FygKkATPJZtFR"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-9qb-laketransit",
+          "name": "Lake Transit",
+          "website": "https://laketransit.org/",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "7"
+            },
+            {
+              "feed_onestop_id": "f-9qb-laketransit~ca~us~rt"
+            }
+          ],
+          "tags": {
+            "calitp_organization_id": "recPwXKbGLL4aIqXV",
+            "us_ntd_id": "91053",
+            "wikidata_id": "Q6478146"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-9qhc-beaumont~ca~us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://gtfs.remix.com/beaumont_transit.zip",
+        "static_historic": [
+          "https://data.trilliumtransit.com/gtfs/beaumont-ca-us/beaumont-ca-us.zip"
+        ]
+      },
+      "tags": {
+        "calitp_dataset_id": "rec3JrHgwN8mvOhm4",
+        "gtfs_data_exchange": "beaumont-pass-transit"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-9qhc-beaumonttransitsystem",
+          "name": "Beaumont Transit",
+          "website": "https://www.beaumontca.gov/90/Transit",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "73"
+            },
+            {
+              "feed_onestop_id": "f-9qhc-beaumont~ca~us~rt"
+            },
+            {
+              "feed_onestop_id": "f-9qhc-beaumont~ca~us~rt~alerts"
+            }
+          ],
+          "tags": {
+            "calitp_organization_id": "reciWrBgYsAIm9eKK",
+            "wikidata_id": "Q7142408"
+          }
+        }
+      ]
+    },
+    {
       "id": "f-albany~ga~us",
       "spec": "gtfs",
       "urls": {
@@ -394,6 +463,7 @@
           "name": "Lathrop Transit",
           "website": "https://www.lathroptransit.com/",
           "tags": {
+            "calitp_organization_id": "recLDa1xh1CTJVs54",
             "us_ntd_id": "99479"
           }
         }
