@@ -1894,6 +1894,34 @@
       }
     },
     {
+      "id": "f-jasper~ab~ca",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://passio3.com/jaspercan/passioTransit/gtfs/google_transit.zip"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-jasper~ab~ca",
+          "name": "Jasper Transit",
+          "website": "https://www.jasper-alberta.ca/p/transit",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-jasper~ab~ca~rt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-jasper~ab~ca~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://passio3.com/jaspercan/passioTransit/gtfs/realtime/vehiclePositions",
+        "realtime_trip_updates": "https://passio3.com/jaspercan/passioTransit/gtfs/realtime/tripUpdates",
+        "realtime_alerts": "https://passio3.com/jaspercan/passioTransit/gtfs/realtime/serviceAlerts"
+      }
+    },
+    {
       "id": "f-jax~il~us",
       "spec": "gtfs",
       "urls": {
@@ -2960,9 +2988,23 @@
         {
           "onestop_id": "o-yellowknife~transit",
           "name": "Yellowknife Transit",
-          "website": "https://www.yellowknife.ca/en/living-here/transit.aspx"
+          "website": "https://www.yellowknife.ca/en/living-here/transit.aspx",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-yellowknife~transit~rt"
+            }
+          ]
         }
       ]
+    },
+    {
+      "id": "f-yellowknife~transit~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://passio3.com/yellowknife/passioTransit/gtfs/realtime/vehiclePositions",
+        "realtime_trip_updates": "https://passio3.com/yellowknife/passioTransit/gtfs/realtime/tripUpdates",
+        "realtime_alerts": "https://passio3.com/yellowknife/passioTransit/gtfs/realtime/serviceAlerts"
+      }
     }
   ]
 }

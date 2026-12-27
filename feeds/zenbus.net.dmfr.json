@@ -2,6 +2,47 @@
   "$schema": "https://dmfr.transit.land/json-schema/dmfr.schema-v0.6.0.json",
   "feeds": [
     {
+      "id": "f-hubup~saint~hyacinthe",
+      "supersedes_ids": [
+        "f-hubup~saint-hyacinthe"
+      ],
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://zenbus.net/gtfs/static/download.zip?dataset=saint-hyacinthe",
+        "static_historic": [
+          "https://gtfs-rt.infra-hubup.fr/lpdlestd/current/revision/gtfs"
+        ]
+      },
+      "operators": [
+        {
+          "onestop_id": "o-hubup~saint~hyacinthe",
+          "supersedes_ids": [
+            "o-hubup~saint-hyacinthe"
+          ],
+          "name": "Ville de Saint-Hyacinthe",
+          "short_name": "VSH",
+          "website": "https://www.st-hyacinthe.ca/services-aux-citoyens/transport-collectif",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-hubup~saint~hyacinthe~rt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f-hubup~saint~hyacinthe~rt",
+      "supersedes_ids": [
+        "f-hubup~saint-hyacinthe~rt"
+      ],
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://zenbus.net/gtfs/rt/poll.proto?file=vp&dataset=saint-hyacinthe",
+        "realtime_trip_updates": "https://zenbus.net/gtfs/rt/poll.proto?file=tu&dataset=saint-hyacinthe",
+        "realtime_alerts": "https://zenbus.net/gtfs/rt/poll.proto?file=sa&dataset=saint-hyacinthe"
+      }
+    },
+    {
       "id": "f-lisatis~lavaur~fr",
       "spec": "gtfs",
       "urls": {

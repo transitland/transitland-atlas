@@ -12,11 +12,25 @@
           "onestop_id": "o-grande~prairie~ab~ca",
           "name": "Grande Prairie Transit",
           "website": "https://cityofgp.com/roads-transportation/public-transit",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-grande~prairie~ab~ca~rt"
+            }
+          ],
           "tags": {
             "wikidata_id": "Q5595340"
           }
         }
       ]
+    },
+    {
+      "id": "f-grande~prairie~ab~ca~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://gpt.mapstrat.com/current/gtfrealtime_VehiclePositions.bin",
+        "realtime_trip_updates": "https://gpt.mapstrat.com/current/gtfrealtime_TripUpdates.bin",
+        "realtime_alerts": "https://gpt.mapstrat.com/current/gtfrealtime_ServiceAlerts.bin"
+      }
     }
   ]
 }
