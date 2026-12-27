@@ -5,7 +5,7 @@
       "id": "f-75cj-mobi~rio~rt",
       "spec": "gtfs-rt",
       "urls": {
-        "realtime_vehicle_positions": "https://dados.mobilidade.rio/gtfs/realtime"
+        "realtime_vehicle_positions": "https://dados.mobilidade.rio/gtfs/realtime/brt/vehicle-positions"
       },
       "license": {
         "spdx_identifier": "CC-BY-4.0",
@@ -40,6 +40,9 @@
           "associated_feeds": [
             {
               "gtfs_agency_id": "22003"
+            },
+            {
+              "feed_onestop_id": "f-rioonibus~br~rt"
             }
           ],
           "tags": {
@@ -53,6 +56,9 @@
           "associated_feeds": [
             {
               "gtfs_agency_id": "22002"
+            },
+            {
+              "feed_onestop_id": "f-rioonibus~br~rt"
             }
           ],
           "tags": {
@@ -79,6 +85,9 @@
           "associated_feeds": [
             {
               "gtfs_agency_id": "22005"
+            },
+            {
+              "feed_onestop_id": "f-rioonibus~br~rt"
             }
           ]
         },
@@ -89,10 +98,25 @@
           "associated_feeds": [
             {
               "gtfs_agency_id": "22004"
+            },
+            {
+              "feed_onestop_id": "f-rioonibus~br~rt"
             }
           ]
         }
       ]
+    },
+    {
+      "id": "f-rioonibus~br~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://dados.mobilidade.rio/gtfs/realtime/onibus/vehicle-positions"
+      },
+      "license": {
+        "spdx_identifier": "CC-BY-4.0",
+        "use_without_attribution": "no",
+        "create_derived_product": "yes"
+      }
     }
   ]
 }
