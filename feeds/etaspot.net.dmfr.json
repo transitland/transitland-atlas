@@ -78,6 +78,63 @@
       "spec": "gtfs",
       "urls": {
         "static_current": "https://s3.amazonaws.com/etatransit.gtfs/auburn.etaspot.net/gtfs.zip"
+      },
+      "operators": [
+        {
+          "onestop_id": "o-auburn~university",
+          "name": "Tiger Transit",
+          "website": "https://www.auburn.edu/administration/transit/",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-auburn~university~rt"
+            }
+          ],
+          "tags": {
+            "wikidata_id": "Q131325053"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-auburn~university~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://s3.amazonaws.com/etatransit.gtfs/auburn.etaspot.net/position_updates.pb",
+        "realtime_trip_updates": "https://s3.amazonaws.com/etatransit.gtfs/auburn.etaspot.net/trip_updates.pb",
+        "realtime_alerts": "https://s3.amazonaws.com/etatransit.gtfs/auburn.etaspot.net/alerts.pb"
+      }
+    },
+    {
+      "id": "f-boisestateuniversity~id~us",
+      "spec": "gtfs",
+      "urls": {
+        "static_current": "https://s3.amazonaws.com/etatransit.gtfs/boisestate.etaspot.net/gtfs.zip",
+        "static_historic": [
+          "https://rapid.nationalrtap.org/GTFSFileManagement/UserUploadFiles/13745/boisestate_gtfs.zip"
+        ]
+      },
+      "operators": [
+        {
+          "onestop_id": "o-boisestateuniversity~id~us",
+          "name": "Boise State University",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-boisestateuniversity~id~us~rt"
+            }
+          ],
+          "tags": {
+            "us_ntd_id": "00416"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f-boisestateuniversity~id~us~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://s3.amazonaws.com/etatransit.gtfs/boisestate.etaspot.net/position_updates.pb",
+        "realtime_trip_updates": "https://s3.amazonaws.com/etatransit.gtfs/boisestate.etaspot.net/trip_updates.pb",
+        "realtime_alerts": "https://s3.amazonaws.com/etatransit.gtfs/boisestate.etaspot.net/alerts.pb"
       }
     },
     {
@@ -320,6 +377,11 @@
         {
           "onestop_id": "o-dr7-dutchesscounty",
           "name": "Dutchess County",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-dutchess~county~ny~rt"
+            }
+          ],
           "tags": {
             "twitter_general": "DutchessCoGov",
             "us_ntd_id": "20010",
@@ -327,6 +389,15 @@
           }
         }
       ]
+    },
+    {
+      "id": "f-dutchess~county~ny~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://s3.amazonaws.com/etatransit.gtfs/dutchesscounty.etaspot.net/position_updates.pb",
+        "realtime_trip_updates": "https://s3.amazonaws.com/etatransit.gtfs/dutchesscounty.etaspot.net/trip_updates.pb",
+        "realtime_alerts": "https://s3.amazonaws.com/etatransit.gtfs/dutchesscounty.etaspot.net/alerts.pb"
+      }
     },
     {
       "id": "f-go~como",
@@ -342,12 +413,26 @@
           "onestop_id": "o-go~como",
           "name": "City of Columbia",
           "short_name": "Go COMO",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-go~como~rt"
+            }
+          ],
           "tags": {
             "us_ntd_id": "70016",
             "wikidata_id": "Q5149879"
           }
         }
       ]
+    },
+    {
+      "id": "f-go~como~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://s3.amazonaws.com/etatransit.gtfs/gocomotransit.etaspot.net/position_updates.pb",
+        "realtime_trip_updates": "https://s3.amazonaws.com/etatransit.gtfs/gocomotransit.etaspot.net/trip_updates.pb",
+        "realtime_alerts": "https://s3.amazonaws.com/etatransit.gtfs/gocomotransit.etaspot.net/alerts.pb"
+      }
     },
     {
       "id": "f-high~valley~transit~district",
@@ -528,12 +613,26 @@
           "onestop_id": "o-richland~county~transit",
           "name": "Richland County Transit",
           "website": "https://rctbuses.com/",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-richland~county~transit~rt"
+            }
+          ],
           "tags": {
             "us_ntd_id": "50090",
             "wikidata_id": "Q7330624"
           }
         }
       ]
+    },
+    {
+      "id": "f-richland~county~transit~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://s3.amazonaws.com/etatransit.gtfs/rctpublic.etaspot.net/position_updates.pb",
+        "realtime_trip_updates": "https://s3.amazonaws.com/etatransit.gtfs/rctpublic.etaspot.net/trip_updates.pb",
+        "realtime_alerts": "https://s3.amazonaws.com/etatransit.gtfs/rctpublic.etaspot.net/alerts.pb"
+      }
     },
     {
       "id": "f-stony~brook~university~ny~us",
