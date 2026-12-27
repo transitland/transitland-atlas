@@ -243,11 +243,25 @@
           "name": "Greenville Area Transit",
           "short_name": "GREAT",
           "website": "https://www.greenvillenc.gov/government/public-works/great-bus-system",
+          "associated_feeds": [
+            {
+              "feed_onestop_id": "f-dq2-great~rt"
+            }
+          ],
           "tags": {
             "us_ntd_id": "40095"
           }
         }
       ]
+    },
+    {
+      "id": "f-dq2-great~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "https://s3.amazonaws.com/etatransit.gtfs/great.etaspot.net/position_updates.pb",
+        "realtime_trip_updates": "https://s3.amazonaws.com/etatransit.gtfs/great.etaspot.net/trip_updates.pb",
+        "realtime_alerts": "https://s3.amazonaws.com/etatransit.gtfs/great.etaspot.net/alerts.pb"
+      }
     },
     {
       "id": "f-dqb0q-charlottesvilleareatransit",
