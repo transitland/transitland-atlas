@@ -14,11 +14,8 @@
         {
           "onestop_id": "o-dpxt-niagararegiontransit",
           "name": "Niagara Transit",
-          "website": "https://nrtransit.ca/",
+          "website": "https://niagaratransit.ca/",
           "associated_feeds": [
-            {
-              "gtfs_agency_id": "1"
-            },
             {
               "feed_onestop_id": "f-dpxt-niagaratransit~rt"
             }
@@ -33,9 +30,9 @@
       "id": "f-dpxt-niagaratransit~rt",
       "spec": "gtfs-rt",
       "urls": {
-        "realtime_vehicle_positions": "http://whereis.yourbus.com/gtfsrt/vehicles",
-        "realtime_trip_updates": "http://whereis.yourbus.com/gtfsrt/trips",
-        "realtime_alerts": "http://whereis.yourbus.com/gtfsrt/alerts"
+        "realtime_vehicle_positions": "https://gtfs.niagaratransit.ca/vehiclepositions",
+        "realtime_trip_updates": "https://gtfs.niagaratransit.ca/tripupdates",
+        "realtime_alerts": "https://gtfs.niagaratransit.ca/alerts"
       }
     }
   ]
