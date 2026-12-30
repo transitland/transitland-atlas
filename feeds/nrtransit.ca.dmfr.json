@@ -13,13 +13,30 @@
       "operators": [
         {
           "onestop_id": "o-dpxt-niagararegiontransit",
-          "name": "Niagara Region Transit",
+          "name": "Niagara Transit",
           "website": "https://nrtransit.ca/",
+          "associated_feeds": [
+            {
+              "gtfs_agency_id": "1"
+            },
+            {
+              "feed_onestop_id": "f-dpxt-niagaratransit~rt"
+            }
+          ],
           "tags": {
             "wikidata_id": "Q17017099"
           }
         }
       ]
+    },
+    {
+      "id": "f-dpxt-niagaratransit~rt",
+      "spec": "gtfs-rt",
+      "urls": {
+        "realtime_vehicle_positions": "http://whereis.yourbus.com/gtfsrt/vehicles",
+        "realtime_trip_updates": "http://whereis.yourbus.com/gtfsrt/trips",
+        "realtime_alerts": "http://whereis.yourbus.com/gtfsrt/alerts"
+      }
     }
   ]
 }
