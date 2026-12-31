@@ -53,7 +53,6 @@ Usage:
 import argparse
 import csv
 import io
-import json
 import logging
 import re
 import zipfile
@@ -62,6 +61,8 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
+
+import repin
 
 REPO_ROOT = Path(__file__).parent.parent
 FEEDS_DIR = REPO_ROOT / "feeds"
@@ -80,19 +81,6 @@ STALE = "no file covers today"
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
 logger = logging.getLogger(__name__)
-
-
-def tagged_feeds(feeds_dir):
-    """Yield (path, document, feed) for every feed carrying the dataset tag."""
-    for path in sorted(Path(feeds_dir).glob("*.dmfr.json")):
-        try:
-            doc = json.loads(path.read_text(encoding="utf-8"))
-        except (OSError, ValueError) as e:
-            logger.warning("%s: could not read (%s), skipping", path.name, e)
-            continue
-        for feed in doc.get("feeds", []):
-            if (feed.get("tags") or {}).get(TAG):
-                yield path, doc, feed
 
 
 def file_ids(session, dataset):
@@ -222,10 +210,6 @@ def resolve(session, dataset, current_url, today):
     return url, "update"
 
 
-def write_feeds_file(path, doc):
-    path.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-
-
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--dry-run", action="store_true", help="report without writing")
@@ -237,51 +221,15 @@ def main():
     session = requests.Session()
     session.headers["User-Agent"] = "transitland-atlas update-opendata-wroclaw-urls"
 
-    changed_docs = {}
-    considered = resolved = updated = 0
-    stale = []
-    for path, doc, feed in tagged_feeds(FEEDS_DIR):
-        considered += 1
-        feed_id = feed.get("id", "?")
+    def target(feed, current_url):
         dataset = feed["tags"][TAG]
-        current_url = (feed.get("urls") or {}).get("static_current")
-        logger.info("%s: dataset %s, pinned %s", feed_id, dataset, current_url)
-        try:
-            url, reason = resolve(session, dataset, current_url, args.today)
-        except Exception as e:
-            # Deliberately broad: one bad payload should cost this feed only.
-            logger.error("%s: could not resolve dataset %s: %s", feed_id, dataset, e)
-            continue
+        logger.info("%s: dataset %s, pinned %s", feed.get("id"), dataset, current_url)
+        url, reason = resolve(session, dataset, current_url, args.today)
         if reason == STALE:
-            # The portal answered, but the feed is left serving an expired
-            # timetable: that needs a person, so it fails the run below.
-            logger.error("%s: %s, leaving as-is", feed_id, reason)
-            stale.append(feed_id)
-            continue
-        resolved += 1
-        if reason == "current":
-            logger.info("%s: already current", feed_id)
-            continue
-        logger.info("%s: %s -> %s", feed_id, current_url, url)
-        feed.setdefault("urls", {})["static_current"] = url
-        changed_docs[path] = doc
-        updated += 1
+            raise repin.StaleFeed(reason)
+        return url
 
-    for path, doc in changed_docs.items():
-        if args.dry_run:
-            logger.info("would write %s", path.name)
-        else:
-            write_feeds_file(path, doc)
-            logger.info("wrote %s", path.name)
-
-    logger.info("%d tagged feed(s), %d resolved, %d updated", considered, resolved, updated)
-    if stale:
-        logger.error("no current file for: %s", ", ".join(stale))
-        return 1
-    if considered and not resolved:
-        logger.error("no tagged feed could be resolved")
-        return 1
-    return 0
+    return repin.run(FEEDS_DIR, [TAG], target, args.dry_run)
 
 
 if __name__ == "__main__":
