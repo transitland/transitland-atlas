@@ -254,7 +254,7 @@ def feeds_dir(tmp_path):
 def test_only_fully_tagged_feeds_are_selected(feeds_dir):
     """Half-tagged feeds are skipped rather than guessed at, and neither an
     unparseable nor an undecodable file stops the scan."""
-    found = [feed["id"] for _, _, feed in uu.tagged_feeds(feeds_dir)]
+    found = [feed["id"] for _, _, feed in uu.repin.tagged_feeds(feeds_dir, uu.TAGS)]
     assert found == ["f-tagged"]
 
 

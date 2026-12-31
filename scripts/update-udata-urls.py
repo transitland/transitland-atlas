@@ -62,13 +62,14 @@ Usage:
 """
 
 import argparse
-import json
 import logging
 import re
 from datetime import datetime, timezone
 from pathlib import Path
 
 import requests
+
+import repin
 
 REPO_ROOT = Path(__file__).parent.parent
 FEEDS_DIR = REPO_ROOT / "feeds"
@@ -78,6 +79,8 @@ DATASET_API = "https://{host}/api/1/datasets/{slug}/"
 # data.gouv.fr dataset's resources are GTFS. It accepts the udata dataset id.
 TDG_DATASET_API = "https://transport.data.gouv.fr/api/datasets/{dataset_id}"
 TIMEOUT = 60
+
+TAGS = ("udata_host", "udata_dataset")
 
 # udata portals this job is allowed to contact. See the note above: this list
 # is the reason a feed file cannot redirect the job somewhere arbitrary.
@@ -96,25 +99,6 @@ DATA_GOUV_PERMALINK = "https://www.data.gouv.fr/api/1/datasets/r/{resource_id}"
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
 logger = logging.getLogger(__name__)
-
-
-def tagged_feeds(feeds_dir):
-    """Yield (path, document, feed) for every feed carrying the udata tags.
-
-    A file that cannot be read or parsed is skipped rather than allowed to end
-    the scan; one bad file should not strand every other feed.
-    """
-    for path in sorted(Path(feeds_dir).glob("*.dmfr.json")):
-        try:
-            doc = json.loads(path.read_text(encoding="utf-8"))
-        except (OSError, ValueError) as e:
-            # ValueError covers JSONDecodeError and UnicodeDecodeError alike.
-            logger.warning("%s: could not read (%s), skipping", path.name, e)
-            continue
-        for feed in doc.get("feeds", []):
-            tags = feed.get("tags") or {}
-            if tags.get("udata_host") and tags.get("udata_dataset"):
-                yield path, doc, feed
 
 
 def _published_at(resource):
@@ -250,12 +234,6 @@ def url_is_live(session, url):
         return False
 
 
-def write_feeds_file(path, doc):
-    path.write_text(
-        json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
-    )
-
-
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--dry-run", action="store_true", help="report without writing")
@@ -267,63 +245,30 @@ def main():
     session = requests.Session()
     session.headers["User-Agent"] = "transitland-atlas update-udata-urls"
 
-    # Several feeds can share one file, so collect edits and write each file once.
-    changed_docs = {}
-    considered = resolved = updated = 0
-
-    for path, doc, feed in tagged_feeds(FEEDS_DIR):
-        considered += 1
+    def target(feed, current_url):
         tags = feed["tags"]
-        host, slug = tags["udata_host"], tags["udata_dataset"]
-        feed_id = feed.get("id", "?")
-
-        try:
-            zips = zip_resources(session, host, slug, tags.get("udata_resource_title"))
-        except Exception as e:
-            # Deliberately broad: one malformed resource or unexpected payload
-            # shape should cost this feed, not every other feed in the run.
-            logger.error("%s: could not resolve %s/%s: %s", feed_id, host, slug, e)
-            continue
-        resolved += 1
-
-        current_url = (feed.get("urls") or {}).get("static_current")
+        zips = zip_resources(
+            session,
+            tags["udata_host"],
+            tags["udata_dataset"],
+            tags.get("udata_resource_title"),
+        )
         resource, reason = pick_target(zips, current_url)
-        newest_url = resource["url"]
-
+        url = resource["url"]
         if reason == "current":
-            logger.info("%s: already current (%s)", feed_id, resource.get("title"))
-            continue
+            return current_url
         if reason == "not-newer":
             logger.error(
-                "%s: newest resource %s is not newer than the pinned one, leaving as-is",
-                feed_id,
-                newest_url,
+                "  newest resource %s is not newer than the pinned one, leaving as-is",
+                url,
             )
-            continue
+            return current_url
+        if not args.no_verify and not url_is_live(session, url):
+            logger.error("  newest resource %s is not reachable, leaving as-is", url)
+            return current_url
+        return url
 
-        if not args.no_verify and not url_is_live(session, newest_url):
-            logger.error("%s: newest resource is not reachable, leaving as-is", feed_id)
-            continue
-
-        logger.info("%s: %s -> %s", feed_id, current_url, newest_url)
-        feed.setdefault("urls", {})["static_current"] = newest_url
-        changed_docs[path] = doc
-        updated += 1
-
-    for path, doc in changed_docs.items():
-        if args.dry_run:
-            logger.info("would write %s", path.name)
-        else:
-            write_feeds_file(path, doc)
-            logger.info("wrote %s", path.name)
-
-    logger.info(
-        "%d tagged feed(s), %d resolved, %d updated", considered, resolved, updated
-    )
-    if considered and not resolved:
-        logger.error("no tagged feed could be resolved")
-        return 1
-    return 0
+    return repin.run(FEEDS_DIR, TAGS, target, args.dry_run)
 
 
 if __name__ == "__main__":
