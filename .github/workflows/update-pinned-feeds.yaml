@@ -1,4 +1,4 @@
-name: Update udata-hosted feeds
+name: Re-pin feed URLs
 
 on:
   workflow_dispatch:
@@ -15,9 +15,36 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  scheduled:
+  repin:
+    name: ${{ matrix.name }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    # Each source runs scripts/update-<source>-urls.py and gets its own auto-PR
+    # from auto/<source>-feeds, so a bad update from one never holds up another.
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+        - source: udata
+          name: udata-hosted feeds
+          about: >-
+            tagged `udata_host`/`udata_dataset`, whose publishers mint a new
+            resource per snapshot rather than updating one in place
+        - source: opendata-wroclaw
+          name: OpenData Wrocław feeds
+          about: >-
+            tagged `opendata_wroclaw_dataset`, whose publisher uploads each
+            timetable as a new file covering about two weeks
+        - source: data-slovensko
+          name: data.slovensko.sk feeds
+          about: >-
+            tagged `data_slovensko_sk_dataset`, whose catalog gives each new
+            edition its own download URL
+        - source: ckan
+          name: CKAN-hosted feeds
+          about: >-
+            tagged `ckan_host`/`ckan_dataset`, whose publishers add a new
+            resource per release rather than updating one in place
     steps:
     - uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1 # v3.2.0
       id: app-token
@@ -41,8 +68,8 @@ jobs:
         key: transitland-${{ runner.os }}-${{ hashFiles('scripts/install-transitland-lib.sh') }}
     - name: Install transitland-lib
       run: scripts/install-transitland-lib.sh
-    - name: Re-pin feeds whose udata publisher mints a resource per snapshot
-      run: uv run --locked scripts/update-udata-urls.py
+    - name: Re-pin feeds
+      run: uv run --locked scripts/update-${{ matrix.source }}-urls.py
     - name: Format in the opinionated DMFR format
       run: |
         find ./feeds -type f -name "*.dmfr.json" -exec transitland dmfr format --save {} \;
@@ -52,10 +79,13 @@ jobs:
     - name: Open or update auto-PR if anything changed
       env:
         GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        SOURCE: ${{ matrix.source }}
+        NAME: ${{ matrix.name }}
+        ABOUT: ${{ matrix.about }}
       run: |
         scripts/auto-pr.sh \
-          --branch-name "auto/udata-feeds" \
-          --pr-title "Automatic update of udata-hosted feeds" \
-          --pr-body "Automatically re-pinned feeds tagged \`udata_host\`/\`udata_dataset\`, whose publishers mint a new resource per snapshot rather than updating one in place." \
-          --commit-message "Re-pinned udata-hosted feeds at $(date -u)" \
+          --branch-name "auto/$SOURCE-feeds" \
+          --pr-title "Automatic update of $NAME" \
+          --pr-body "Automatically re-pinned feeds $ABOUT." \
+          --commit-message "Re-pinned $NAME at $(date -u)" \
           --trigger-workflow ""
