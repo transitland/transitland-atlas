@@ -51,18 +51,15 @@ Usage:
 """
 
 import argparse
-import csv
-import io
 import logging
 import re
-import zipfile
-import zlib
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
 
 import repin
+from repin import covers, service_window
 
 REPO_ROOT = Path(__file__).parent.parent
 FEEDS_DIR = REPO_ROOT / "feeds"
@@ -76,7 +73,6 @@ MIN_DAYS_AHEAD = 7
 # Files are about 12 MB; stop walking back after this many so a run in which
 # nothing qualifies does not download the whole archive.
 MAX_CANDIDATES = 8
-REQUIRED_FILES = ("agency.txt", "stops.txt", "routes.txt", "trips.txt", "stop_times.txt")
 STALE = "no file covers today"
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
@@ -100,51 +96,6 @@ def pinned_id(url):
     """The file id in a pinned download URL, or None if it is not one."""
     m = DOWNLOAD_RE.match(url or "")
     return int(m.group(1)) if m else None
-
-
-def _parse_date(value):
-    return datetime.strptime(value.strip(), "%Y%m%d").date()
-
-
-def service_window(data):
-    """Return (first, last) service dates of a GTFS zip, or None if it is not GTFS.
-
-    The window is the span of calendar.txt and the added dates in
-    calendar_dates.txt. That is coarser than resolving every service day, but
-    the question here is only whether a file is current, not which days run.
-    """
-    try:
-        z = zipfile.ZipFile(io.BytesIO(data))
-        names = set(z.namelist())
-        if not all(n in names for n in REQUIRED_FILES):
-            return None
-
-        def rows(name):
-            if name not in names:
-                return []
-            with z.open(name) as f:
-                return list(csv.DictReader(io.TextIOWrapper(f, encoding="utf-8-sig")))
-
-        dates = []
-        for r in rows("calendar.txt"):
-            dates += [_parse_date(r["start_date"]), _parse_date(r["end_date"])]
-        for r in rows("calendar_dates.txt"):
-            if (r.get("exception_type") or "").strip() == "1":
-                dates.append(_parse_date(r["date"]))
-    # A damaged upload fails in many ways besides BadZipFile: a CRC mismatch,
-    # a truncated deflate stream, an unsupported compression method, a
-    # malformed CSV or bad encoding. Any of them makes this file unusable, not
-    # the dataset, so the caller can still fall back to an older upload.
-    except (zipfile.BadZipFile, zlib.error, NotImplementedError, EOFError, OSError,
-            csv.Error, UnicodeDecodeError, KeyError, ValueError):
-        return None
-    if not dates:
-        return None
-    return min(dates), max(dates)
-
-
-def covers(window, today):
-    return bool(window) and window[0] <= today <= window[1]
 
 
 def qualifies(window, today, min_days_ahead=MIN_DAYS_AHEAD):
