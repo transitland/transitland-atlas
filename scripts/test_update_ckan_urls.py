@@ -43,7 +43,7 @@ class FakeSession:
 
 
 def resolve(session, current_url, host=HOST):
-    return ck.resolve(session, host, "d", current_url)
+    return ck.resolve(ck.Catalog(session), host, "d", current_url)
 
 
 OLD = res("old.zip", "2026-10-01T00:00:00", last_modified="2026-12-31T00:00:00")
@@ -74,6 +74,23 @@ def test_nested_feed_keeps_its_path():
 
 def test_missing_timestamp_sorts_oldest():
     assert resolve(FakeSession([res("odd.zip", None), OLD]), None) == BASE + "old.zip"
+
+
+def test_feeds_sharing_a_dataset_get_one_lookup():
+    session = FakeSession([NEW])
+    catalog = ck.Catalog(session)
+    for n in "12":
+        assert ck.resolve(catalog, HOST, "d", f"{BASE}gone.zip#{n}/g.zip") == f"{BASE}new.zip#{n}/g.zip"
+    assert len(session.requested) == 1
+
+
+def test_a_failed_lookup_is_not_retried_for_the_next_feed():
+    session = FakeSession([])
+    catalog = ck.Catalog(session)
+    for _ in range(2):
+        with pytest.raises(ValueError):
+            ck.resolve(catalog, HOST, "d", None)
+    assert len(session.requested) == 1
 
 
 def test_host_outside_the_allowlist_is_never_contacted():

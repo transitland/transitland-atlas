@@ -88,10 +88,30 @@ def zip_resources(session, host, dataset):
     return zips
 
 
-def resolve(session, host, dataset, current_url):
+class Catalog:
+    """Looks up each dataset once, so feeds that share one move or fail together."""
+
+    def __init__(self, session):
+        self.session = session
+        self._answers = {}
+
+    def zip_resources(self, host, dataset):
+        key = (host, dataset)
+        if key not in self._answers:
+            try:
+                self._answers[key] = zip_resources(self.session, host, dataset)
+            except Exception as e:
+                self._answers[key] = e
+        answer = self._answers[key]
+        if isinstance(answer, Exception):
+            raise answer
+        return answer
+
+
+def resolve(catalog, host, dataset, current_url):
     """Return the URL to pin, which is current_url when nothing is newer."""
     pinned_url, _, member = (current_url or "").partition("#")
-    zips = zip_resources(session, host, dataset)
+    zips = catalog.zip_resources(host, dataset)
     newest = max(zips, key=_created_at)
     if any(res["url"] == pinned_url and _created_at(res) >= _created_at(newest) for res in zips):
         return current_url
@@ -105,10 +125,11 @@ def main():
 
     session = requests.Session()
     session.headers["User-Agent"] = "transitland-atlas update-ckan-urls"
+    catalog = Catalog(session)
 
     def target(feed, current_url):
         host, dataset = (feed["tags"][tag] for tag in TAGS)
-        return resolve(session, host, dataset, current_url)
+        return resolve(catalog, host, dataset, current_url)
 
     return repin.run(FEEDS_DIR, TAGS, target, args.dry_run)
 
