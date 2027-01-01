@@ -4,7 +4,10 @@ Run from the repository root, as CI does:
     uv run --with pytest pytest scripts/ -q
 """
 
+import io
 import json
+import zipfile
+from datetime import date
 
 import pytest
 
@@ -60,3 +63,19 @@ def test_fails_when_nothing_resolves(feeds_file):
 def test_stale_feed_fails_but_others_are_written(feeds_file):
     assert repin.run(feeds_file.parent, ["t"], resolver(a=repin.StaleFeed("x"), b="new-b")) == 1
     assert pins(feeds_file) == ["old-a", "new-b", "old"]
+
+
+@pytest.mark.parametrize("folders, expected", [
+    ([""], (date(2026, 12, 1), date(2027, 3, 31))),
+    (["gtfs (4)/"], (date(2026, 12, 1), date(2027, 3, 31))),
+    (["a/", "b/"], None),
+    ([], None),
+])
+def test_service_window_reads_one_folder(folders, expected):
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as z:
+        for folder in folders:
+            for name in repin.REQUIRED_FILES:
+                z.writestr(folder + name, "")
+            z.writestr(folder + "calendar.txt", "service_id,start_date,end_date\nc,20261201,20270331\n")
+    assert repin.service_window(buf.getvalue()) == expected
